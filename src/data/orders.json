@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "NN-240100",
+    "customerId": "u1",
+    "customerName": "Demo Customer",
+    "email": "demo@nayam.demo",
+    "mobile": "9840010000",
+    "items": [
+      {
+        "productId": "p21",
+        "variantId": "roasted-makhana-250",
+        "name": "Roasted Makhana",
+        "label": "250 g",
+        "price": 150,
+        "qty": 1
+      },
+      {
+        "productId": "p9",
+        "variantId": "cashew-nuts-100",
+        "name": "Cashew Nuts",
+        "label": "100 g",
+        "price": 123,
+        "qty": 2
+      },
+      {
+        "productId": "p11",
+        "variantId": "walnuts-250",
+        "name": "Walnut Kernels",
+        "label": "250 g",
+        "price": 300,
+        "qty": 2
+      }
+    ],
+    "subtotal": 996,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 996,
+    "address": {
+      "id": "a0",
+      "type": "Home",
+      "house": "12",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": "600028",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "status": "Confirmed",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-12-02T17:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-12-02T23:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900000",
+    "createdAt": "2026-12-02T17:47:34.102Z",
+    "estimatedDelivery": "2026-12-06T17:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240101",
+    "customerId": "u2",
+    "customerName": "Karthik Subramanian",
+    "email": "karthik@example.com",
+    "mobile": "9840011111",
+    "items": [
+      {
+        "productId": "p16",
+        "variantId": "moringa-powder-100",
+        "name": "Moringa Powder",
+        "label": "100 g",
+        "price": 42,
+        "qty": 1
+      },
+      {
+        "productId": "p11",
+        "variantId": "walnuts-100",
+        "name": "Walnut Kernels",
+        "label": "100 g",
+        "price": 132,
+        "qty": 2
+      }
+    ],
+    "subtotal": 306,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 60,
+    "total": 366,
+    "address": {
+      "id": "a1",
+      "type": "Home",
+      "house": "13",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": "641002",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Packed",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-30T19:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-12-01T01:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-12-01T07:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900137",
+    "createdAt": "2026-11-30T19:47:34.102Z",
+    "estimatedDelivery": "2026-12-04T19:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240102",
+    "customerId": "u3",
+    "customerName": "Meena Lakshmi",
+    "email": "meena@example.com",
+    "mobile": "9840012222",
+    "items": [
+      {
+        "productId": "p14",
+        "variantId": "dates-250",
+        "name": "Dates (Khajur)",
+        "label": "250 g",
+        "price": 130,
+        "qty": 1
+      }
+    ],
+    "subtotal": 130,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 60,
+    "total": 190,
+    "address": {
+      "id": "a2",
+      "type": "Home",
+      "house": "14",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "pincode": "625001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Cash on Delivery",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-28T17:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-28T23:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-29T05:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-29T11:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-29T17:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-29T23:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900274",
+    "createdAt": "2026-11-28T17:47:34.102Z",
+    "estimatedDelivery": "2026-12-02T17:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240103",
+    "customerId": "u4",
+    "customerName": "Arun Kumar",
+    "email": "arun@example.com",
+    "mobile": "9840013333",
+    "items": [
+      {
+        "productId": "p20",
+        "variantId": "palm-jaggery-500",
+        "name": "Palm Jaggery Powder",
+        "label": "500 g",
+        "price": 181,
+        "qty": 2
+      },
+      {
+        "productId": "p21",
+        "variantId": "roasted-makhana-100",
+        "name": "Roasted Makhana",
+        "label": "100 g",
+        "price": 66,
+        "qty": 2
+      },
+      {
+        "productId": "p13",
+        "variantId": "black-raisins-500",
+        "name": "Black Raisins",
+        "label": "500 g",
+        "price": 209,
+        "qty": 2
+      }
+    ],
+    "subtotal": 912,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 912,
+    "address": {
+      "id": "a3",
+      "type": "Home",
+      "house": "15",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "pincode": "620001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Razorpay (Simulated)",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-26T20:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-27T02:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-27T08:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-27T14:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-27T20:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-28T02:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900411",
+    "createdAt": "2026-11-26T20:47:34.102Z",
+    "estimatedDelivery": "2026-11-30T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240104",
+    "customerId": "u5",
+    "customerName": "Divya Bharathi",
+    "email": "divya@example.com",
+    "mobile": "9840014444",
+    "items": [
+      {
+        "productId": "p-hamper",
+        "variantId": "festive-gift-hamper-std",
+        "name": "Festive Gift Hamper",
+        "label": "Standard pack",
+        "price": 1299,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1299,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 1299,
+    "address": {
+      "id": "a4",
+      "type": "Home",
+      "house": "16",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "pincode": "636001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Net Banking",
+      "status": "Paid"
+    },
+    "status": "Packed",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-24T20:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-25T02:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-25T08:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900548",
+    "createdAt": "2026-11-24T20:47:34.102Z",
+    "estimatedDelivery": "2026-11-28T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240105",
+    "customerId": "u6",
+    "customerName": "Suresh Babu",
+    "email": "suresh@example.com",
+    "mobile": "9840015555",
+    "items": [
+      {
+        "productId": "p21",
+        "variantId": "roasted-makhana-100",
+        "name": "Roasted Makhana",
+        "label": "100 g",
+        "price": 66,
+        "qty": 1
+      },
+      {
+        "productId": "p3",
+        "variantId": "sunflower-seeds-500",
+        "name": "Sunflower Seeds",
+        "label": "500 g",
+        "price": 162,
+        "qty": 1
+      }
+    ],
+    "subtotal": 228,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 60,
+    "total": 288,
+    "address": {
+      "id": "a5",
+      "type": "Home",
+      "house": "17",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "pincode": "627001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-22T18:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-23T00:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-23T06:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-23T12:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-23T18:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-24T00:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900685",
+    "createdAt": "2026-11-22T18:47:34.102Z",
+    "estimatedDelivery": "2026-11-26T18:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240106",
+    "customerId": "u1",
+    "customerName": "Demo Customer",
+    "email": "demo@nayam.demo",
+    "mobile": "9840010000",
+    "items": [
+      {
+        "productId": "p8",
+        "variantId": "almonds-500",
+        "name": "Almonds (Badam)",
+        "label": "500 g",
+        "price": 475,
+        "qty": 2
+      },
+      {
+        "productId": "p7",
+        "variantId": "watermelon-seeds-250",
+        "name": "Watermelon Seeds",
+        "label": "250 g",
+        "price": 140,
+        "qty": 1
+      },
+      {
+        "productId": "p3",
+        "variantId": "sunflower-seeds-500",
+        "name": "Sunflower Seeds",
+        "label": "500 g",
+        "price": 162,
+        "qty": 2
+      }
+    ],
+    "subtotal": 1414,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 1414,
+    "address": {
+      "id": "a0",
+      "type": "Home",
+      "house": "12",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": "600028",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-20T20:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-21T02:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-21T08:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-21T14:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-21T20:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-22T02:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900822",
+    "createdAt": "2026-11-20T20:47:34.102Z",
+    "estimatedDelivery": "2026-11-24T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240107",
+    "customerId": "u2",
+    "customerName": "Karthik Subramanian",
+    "email": "karthik@example.com",
+    "mobile": "9840011111",
+    "items": [
+      {
+        "productId": "p10",
+        "variantId": "pistachios-100",
+        "name": "Pistachios",
+        "label": "100 g",
+        "price": 158,
+        "qty": 1
+      },
+      {
+        "productId": "p13",
+        "variantId": "black-raisins-100",
+        "name": "Black Raisins",
+        "label": "100 g",
+        "price": 48,
+        "qty": 1
+      },
+      {
+        "productId": "p4",
+        "variantId": "flax-seeds-250",
+        "name": "Flax Seeds",
+        "label": "250 g",
+        "price": 70,
+        "qty": 2
+      }
+    ],
+    "subtotal": 346,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 60,
+    "total": 406,
+    "address": {
+      "id": "a1",
+      "type": "Home",
+      "house": "13",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": "641002",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Cash on Delivery",
+      "status": "Refunded"
+    },
+    "status": "Cancelled",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-18T18:47:34.102Z"
+      },
+      {
+        "status": "Cancelled",
+        "at": "2026-11-19T00:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO900959",
+    "createdAt": "2026-11-18T18:47:34.102Z",
+    "estimatedDelivery": "2026-11-22T18:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240108",
+    "customerId": "u3",
+    "customerName": "Meena Lakshmi",
+    "email": "meena@example.com",
+    "mobile": "9840012222",
+    "items": [
+      {
+        "productId": "p-combo2",
+        "variantId": "nuts-trial-combo-std",
+        "name": "Nuts Trial Combo — 600 g",
+        "label": "Standard pack",
+        "price": 649,
+        "qty": 1
+      },
+      {
+        "productId": "p-combo",
+        "variantId": "5-seeds-combo-1250",
+        "name": "5 Seeds Combo — 1.250 KG",
+        "label": "1.250 KG (5 × 250 g)",
+        "price": 529,
+        "qty": 1
+      },
+      {
+        "productId": "p-hamper",
+        "variantId": "festive-gift-hamper-std",
+        "name": "Festive Gift Hamper",
+        "label": "Standard pack",
+        "price": 1299,
+        "qty": 2
+      }
+    ],
+    "subtotal": 3776,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 3776,
+    "address": {
+      "id": "a2",
+      "type": "Home",
+      "house": "14",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "pincode": "625001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Razorpay (Simulated)",
+      "status": "Paid"
+    },
+    "status": "Packed",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-16T17:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-16T23:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-17T05:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO901096",
+    "createdAt": "2026-11-16T17:47:34.102Z",
+    "estimatedDelivery": "2026-11-20T17:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240109",
+    "customerId": "u4",
+    "customerName": "Arun Kumar",
+    "email": "arun@example.com",
+    "mobile": "9840013333",
+    "items": [
+      {
+        "productId": "p8",
+        "variantId": "almonds-500",
+        "name": "Almonds (Badam)",
+        "label": "500 g",
+        "price": 475,
+        "qty": 2
+      },
+      {
+        "productId": "p18",
+        "variantId": "curry-leaf-powder-250",
+        "name": "Curry Leaf Powder",
+        "label": "250 g",
+        "price": 80,
+        "qty": 2
+      },
+      {
+        "productId": "p6",
+        "variantId": "black-sesame-seeds-250",
+        "name": "Black Sesame Seeds",
+        "label": "250 g",
+        "price": 80,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1190,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 1190,
+    "address": {
+      "id": "a3",
+      "type": "Home",
+      "house": "15",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Tiruchirappalli",
+      "state": "Tamil Nadu",
+      "pincode": "620001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Net Banking",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-14T18:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-15T00:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-15T06:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-15T12:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-15T18:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-16T00:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO901233",
+    "createdAt": "2026-11-14T18:47:34.102Z",
+    "estimatedDelivery": "2026-11-18T18:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240110",
+    "customerId": "u5",
+    "customerName": "Divya Bharathi",
+    "email": "divya@example.com",
+    "mobile": "9840014444",
+    "items": [
+      {
+        "productId": "p16",
+        "variantId": "moringa-powder-250",
+        "name": "Moringa Powder",
+        "label": "250 g",
+        "price": 95,
+        "qty": 2
+      },
+      {
+        "productId": "p16",
+        "variantId": "moringa-powder-500",
+        "name": "Moringa Powder",
+        "label": "500 g",
+        "price": 181,
+        "qty": 2
+      }
+    ],
+    "subtotal": 552,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 552,
+    "address": {
+      "id": "a4",
+      "type": "Home",
+      "house": "16",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "pincode": "636001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "UPI",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-12T16:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-12T22:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-13T04:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-13T10:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-13T16:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-13T22:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO901370",
+    "createdAt": "2026-11-12T16:47:34.102Z",
+    "estimatedDelivery": "2026-11-16T16:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240111",
+    "customerId": "u6",
+    "customerName": "Suresh Babu",
+    "email": "suresh@example.com",
+    "mobile": "9840015555",
+    "items": [
+      {
+        "productId": "p10",
+        "variantId": "pistachios-500",
+        "name": "Pistachios",
+        "label": "500 g",
+        "price": 684,
+        "qty": 2
+      },
+      {
+        "productId": "p6",
+        "variantId": "black-sesame-seeds-100",
+        "name": "Black Sesame Seeds",
+        "label": "100 g",
+        "price": 35,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1403,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 1403,
+    "address": {
+      "id": "a5",
+      "type": "Home",
+      "house": "17",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "pincode": "627001",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-10T16:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-10T22:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-11T04:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-11T10:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-11T16:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-11T22:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO901507",
+    "createdAt": "2026-11-10T16:47:34.102Z",
+    "estimatedDelivery": "2026-11-14T16:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240112",
+    "customerId": "u1",
+    "customerName": "Demo Customer",
+    "email": "demo@nayam.demo",
+    "mobile": "9840010000",
+    "items": [
+      {
+        "productId": "p16",
+        "variantId": "moringa-powder-500",
+        "name": "Moringa Powder",
+        "label": "500 g",
+        "price": 181,
+        "qty": 2
+      },
+      {
+        "productId": "p3",
+        "variantId": "sunflower-seeds-100",
+        "name": "Sunflower Seeds",
+        "label": "100 g",
+        "price": 37,
+        "qty": 2
+      },
+      {
+        "productId": "p-hamper",
+        "variantId": "festive-gift-hamper-std",
+        "name": "Festive Gift Hamper",
+        "label": "Standard pack",
+        "price": 1299,
+        "qty": 2
+      }
+    ],
+    "subtotal": 3034,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 3034,
+    "address": {
+      "id": "a0",
+      "type": "Home",
+      "house": "12",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": "600028",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Cash on Delivery",
+      "status": "Pending"
+    },
+    "status": "Packed",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-08T17:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-08T23:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-09T05:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO901644",
+    "createdAt": "2026-11-08T17:47:34.102Z",
+    "estimatedDelivery": "2026-11-12T17:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "NN-240113",
+    "customerId": "u2",
+    "customerName": "Karthik Subramanian",
+    "email": "karthik@example.com",
+    "mobile": "9840011111",
+    "items": [
+      {
+        "productId": "p11",
+        "variantId": "walnuts-250",
+        "name": "Walnut Kernels",
+        "label": "250 g",
+        "price": 300,
+        "qty": 2
+      },
+      {
+        "productId": "p12",
+        "variantId": "mixed-nuts-500",
+        "name": "Mixed Nuts",
+        "label": "500 g",
+        "price": 513,
+        "qty": 1
+      },
+      {
+        "productId": "p15",
+        "variantId": "dried-figs-250",
+        "name": "Dried Figs (Anjeer)",
+        "label": "250 g",
+        "price": 230,
+        "qty": 1
+      }
+    ],
+    "subtotal": 1343,
+    "discount": 0,
+    "coupon": null,
+    "shipping": 0,
+    "total": 1343,
+    "address": {
+      "id": "a1",
+      "type": "Home",
+      "house": "13",
+      "street": "Gandhi Street",
+      "landmark": "Near temple",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": "641002",
+      "isDefault": true
+    },
+    "delivery": "Standard",
+    "payment": {
+      "method": "Razorpay (Simulated)",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "statusHistory": [
+      {
+        "status": "Order Placed",
+        "at": "2026-11-06T20:47:34.102Z"
+      },
+      {
+        "status": "Confirmed",
+        "at": "2026-11-07T02:47:34.102Z"
+      },
+      {
+        "status": "Packed",
+        "at": "2026-11-07T08:47:34.102Z"
+      },
+      {
+        "status": "Shipped",
+        "at": "2026-11-07T14:47:34.102Z"
+      },
+      {
+        "status": "Out for Delivery",
+        "at": "2026-11-07T20:47:34.102Z"
+      },
+      {
+        "status": "Delivered",
+        "at": "2026-11-08T02:47:34.102Z"
+      }
+    ],
+    "tracking": "DEMO901781",
+    "createdAt": "2026-11-06T20:47:34.102Z",
+    "estimatedDelivery": "2026-11-10T20:47:34.102Z",
+    "demo": true
+  }
+]

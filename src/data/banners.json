@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bn1",
+    "title": "5 Seeds Combo — ₹529",
+    "subtitle": "Free shipping across Tamil Nadu",
+    "cta": "Shop the combo",
+    "link": "/product/5-seeds-combo",
+    "active": true
+  },
+  {
+    "id": "bn2",
+    "title": "Welcome offer",
+    "subtitle": "Use WELCOME10 for 10% off your first order",
+    "cta": "Shop now",
+    "link": "/shop",
+    "active": true
+  },
+  {
+    "id": "bn3",
+    "title": "Bulk & gifting",
+    "subtitle": "Planning an event? Ask for bulk pricing",
+    "cta": "Bulk orders",
+    "link": "/bulk-orders",
+    "active": true
+  }
+]

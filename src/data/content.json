@@ -1,0 +1,75 @@
+{
+  "announcements": [
+    "Free shipping across Tamil Nadu on the 5 Seeds Combo",
+    "Use code WELCOME10 for 10% off",
+    "Order on WhatsApp: +91 90259 02235"
+  ],
+  "faqs": [
+    {
+      "id": "f1",
+      "q": "Do you deliver across Tamil Nadu?",
+      "a": "Yes. The 5 Seeds Combo ships free across Tamil Nadu. Other shipping rules shown here are demo settings."
+    },
+    {
+      "id": "f2",
+      "q": "Can I order on WhatsApp?",
+      "a": "Yes. Use the WhatsApp button to send us your cart or an enquiry on +91 90259 02235."
+    },
+    {
+      "id": "f3",
+      "q": "What payment methods are accepted?",
+      "a": "This prototype simulates UPI, card, net banking, COD and Razorpay. No real payment is taken."
+    },
+    {
+      "id": "f4",
+      "q": "Are your products certified organic?",
+      "a": "Certification details have not been supplied. No certification claims are made in this prototype."
+    },
+    {
+      "id": "f5",
+      "q": "How do I track my order?",
+      "a": "Open Track Order and enter your order ID, or view it from your account."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Demo Customer A",
+      "place": "Chennai",
+      "text": "Fresh seeds and neat packing. (Demo testimonial)"
+    },
+    {
+      "id": "t2",
+      "name": "Demo Customer B",
+      "place": "Coimbatore",
+      "text": "The combo is a convenient way to try everything. (Demo testimonial)"
+    },
+    {
+      "id": "t3",
+      "name": "Demo Customer C",
+      "place": "Madurai",
+      "text": "Easy ordering over WhatsApp. (Demo testimonial)"
+    }
+  ],
+  "policies": {
+    "shipping": {
+      "title": "Shipping Policy",
+      "body": "DRAFT — pending client approval.\n\nFree shipping across Tamil Nadu on the 5 Seeds Combo. Other orders: demo flat rate unless the cart exceeds the free-shipping threshold. Standard delivery 3–5 days in Tamil Nadu; other states 5–8 days (illustrative)."
+    },
+    "returns": {
+      "title": "Return and Refund Policy",
+      "body": "DRAFT — pending client approval.\n\nDue to the nature of food products, returns are accepted only for damaged or incorrect items reported within 48 hours of delivery (illustrative)."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "body": "DRAFT — pending client approval.\n\nWe collect only the information needed to process orders and respond to enquiries. This prototype stores demo data only in your browser."
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "body": "DRAFT — pending client approval.\n\nProducts, prices and offers shown in this prototype are illustrative unless stated. Final terms will be supplied by the client."
+    }
+  },
+  "home": {
+    "story": "Nayam Naturals brings simple, wholesome seeds, nuts and herbal essentials to everyday Tamil kitchens. (Draft brand story — pending client approval.)"
+  }
+}

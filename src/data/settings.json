@@ -1,0 +1,41 @@
+{
+  "store": {
+    "name": "Nayam Naturals",
+    "tagline": "Natural • Pure • Herbal",
+    "email": "hello@example.com (demo)",
+    "phone": "+91 90259 02235",
+    "whatsapp": "919025902235",
+    "address": "Tamil Nadu, India (address pending client)"
+  },
+  "shipping": {
+    "freeAbove": 499,
+    "flatRate": 60,
+    "expressSurcharge": 80,
+    "outsideTNRate": 99,
+    "freeComboTN": true,
+    "standardDays": [
+      3,
+      5
+    ],
+    "expressDays": [
+      1,
+      2
+    ]
+  },
+  "payments": {
+    "upi": true,
+    "card": true,
+    "netbanking": true,
+    "cod": true,
+    "razorpay": true
+  },
+  "tax": {
+    "enabled": false,
+    "gstPercent": 5,
+    "note": "Tax settings are placeholders pending client/accountant confirmation."
+  },
+  "preferences": {
+    "lowStockThreshold": 10,
+    "announcement": true
+  }
+}

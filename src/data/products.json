@@ -1,0 +1,1797 @@
+[
+  {
+    "id": "p-combo",
+    "slug": "5-seeds-combo",
+    "name": "5 Seeds Combo — 1.250 KG",
+    "category": "combo-packs",
+    "group": "combo",
+    "kind": "combo",
+    "color": "#064E3B",
+    "short": "Pumpkin, Chia, Sunflower, Flax and White Sesame seeds — 250 g each.",
+    "description": "Five everyday superfood seeds in one value pack: Pumpkin Seeds 250 g, Chia Seeds 250 g, Sunflower Seeds 250 g, Flax Seeds 250 g and White Sesame Seeds 250 g. Total 1.250 KG. Free shipping across Tamil Nadu.",
+    "images": [],
+    "variants": [
+      {
+        "id": "5-seeds-combo-1250",
+        "label": "1.250 KG (5 × 250 g)",
+        "grams": 1250,
+        "price": 529,
+        "stock": 60,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 64,
+    "popularity": 99,
+    "createdAt": "2026-11-30T20:47:34.102Z",
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "visible": true,
+    "freeShipTN": true,
+    "comboItems": [
+      "Pumpkin Seeds — 250g",
+      "Chia Seeds — 250g",
+      "Sunflower Seeds — 250g",
+      "Flax Seeds — 250g",
+      "White Sesame Seeds — 250g"
+    ],
+    "tags": [
+      "vegan",
+      "gluten-free",
+      "combo"
+    ],
+    "ingredients": "Pumpkin seeds, chia seeds, sunflower seeds, flax seeds, white sesame seeds (250 g each).",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Mix into salads, smoothies, porridge, rotis or enjoy as a daily seed mix. (Demo suggestion.)",
+    "allergens": "Contains sesame. May contain traces of nuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "Is shipping free?",
+        "a": "Yes, free shipping across Tamil Nadu for this combo."
+      },
+      {
+        "q": "What is in the pack?",
+        "a": "Five seeds, 250 g each: pumpkin, chia, sunflower, flax and white sesame."
+      }
+    ]
+  },
+  {
+    "id": "p-combo2",
+    "slug": "nuts-trial-combo",
+    "name": "Nuts Trial Combo — 600 g",
+    "category": "combo-packs",
+    "group": "combo",
+    "kind": "combo",
+    "color": "#8a5a2b",
+    "short": "Almonds, cashews and walnuts — 200 g each. (Demo product)",
+    "description": "Almonds, cashews and walnuts — 200 g each. (Demo product) Contents and pricing are illustrative until verified by the client.",
+    "images": [],
+    "variants": [
+      {
+        "id": "nuts-trial-combo-std",
+        "label": "Standard pack",
+        "grams": 600,
+        "price": 649,
+        "mrp": 729,
+        "stock": 25,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 18,
+    "popularity": 70,
+    "createdAt": "2026-11-23T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "visible": true,
+    "freeShipTN": false,
+    "tags": [
+      "vegan",
+      "gluten-free",
+      "combo"
+    ],
+    "ingredients": "Pumpkin seeds, chia seeds, sunflower seeds, flax seeds, white sesame seeds (250 g each).",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Mix into salads, smoothies, porridge, rotis or enjoy as a daily seed mix. (Demo suggestion.)",
+    "allergens": "Contains sesame. May contain traces of nuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "Is shipping free?",
+        "a": "Yes, free shipping across Tamil Nadu for this combo."
+      },
+      {
+        "q": "What is in the pack?",
+        "a": "Five seeds, 250 g each: pumpkin, chia, sunflower, flax and white sesame."
+      }
+    ]
+  },
+  {
+    "id": "p-hamper",
+    "slug": "festive-gift-hamper",
+    "name": "Festive Gift Hamper",
+    "category": "gift-hampers",
+    "group": "combo",
+    "kind": "hamper",
+    "color": "#8a2f4b",
+    "short": "Dates, nuts, raisins and seeds in a gift-ready box. (Demo product)",
+    "description": "Dates, nuts, raisins and seeds in a gift-ready box. (Demo product) Contents and pricing are illustrative until verified by the client.",
+    "images": [],
+    "variants": [
+      {
+        "id": "festive-gift-hamper-std",
+        "label": "Standard pack",
+        "grams": 600,
+        "price": 1299,
+        "mrp": 1499,
+        "stock": 30,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 18,
+    "popularity": 62,
+    "createdAt": "2026-11-22T20:47:34.102Z",
+    "featured": true,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "freeShipTN": false,
+    "tags": [
+      "vegan",
+      "gluten-free",
+      "combo"
+    ],
+    "ingredients": "Pumpkin seeds, chia seeds, sunflower seeds, flax seeds, white sesame seeds (250 g each).",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Mix into salads, smoothies, porridge, rotis or enjoy as a daily seed mix. (Demo suggestion.)",
+    "allergens": "Contains sesame. May contain traces of nuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "Is shipping free?",
+        "a": "Yes, free shipping across Tamil Nadu for this combo."
+      },
+      {
+        "q": "What is in the pack?",
+        "a": "Five seeds, 250 g each: pumpkin, chia, sunflower, flax and white sesame."
+      }
+    ]
+  },
+  {
+    "id": "p1",
+    "slug": "pumpkin-seeds",
+    "name": "Pumpkin Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#6f8f2e",
+    "short": "Crisp green pepitas, perfect for salads and snacking.",
+    "description": "Crisp green pepitas, perfect for salads and snacking. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "pumpkin-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 73,
+        "mrp": 80,
+        "stock": 8,
+        "reserved": 0
+      },
+      {
+        "id": "pumpkin-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 165,
+        "mrp": 185,
+        "stock": 63,
+        "reserved": 0
+      },
+      {
+        "id": "pumpkin-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 314,
+        "mrp": 350,
+        "stock": 25,
+        "reserved": 0
+      },
+      {
+        "id": "pumpkin-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 594,
+        "mrp": 665,
+        "stock": 20,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 54,
+    "popularity": 59,
+    "createdAt": "2026-09-04T20:47:34.102Z",
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": "100% Pumpkin Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "slug": "chia-seeds",
+    "name": "Chia Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#3a3a3a",
+    "short": "Tiny seeds that thicken puddings, smoothies and drinks.",
+    "description": "Tiny seeds that thicken puddings, smoothies and drinks. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "chia-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 53,
+        "stock": 53,
+        "reserved": 0
+      },
+      {
+        "id": "chia-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 120,
+        "stock": 40,
+        "reserved": 0
+      },
+      {
+        "id": "chia-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 228,
+        "stock": 49,
+        "reserved": 0
+      },
+      {
+        "id": "chia-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 432,
+        "stock": 46,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 31,
+    "popularity": 62,
+    "createdAt": "2026-09-10T20:47:34.102Z",
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": "100% Chia Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "slug": "sunflower-seeds",
+    "name": "Sunflower Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#b99a3b",
+    "short": "Mild, nutty kernels for everyday sprinkling.",
+    "description": "Mild, nutty kernels for everyday sprinkling. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "sunflower-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 37,
+        "stock": 49,
+        "reserved": 0
+      },
+      {
+        "id": "sunflower-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 85,
+        "stock": 11,
+        "reserved": 0
+      },
+      {
+        "id": "sunflower-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 162,
+        "stock": 49,
+        "reserved": 0
+      },
+      {
+        "id": "sunflower-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 306,
+        "stock": 36,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 76,
+    "popularity": 47,
+    "createdAt": "2026-10-03T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": "100% Sunflower Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "slug": "flax-seeds",
+    "name": "Flax Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#8b5a2b",
+    "short": "Golden-brown flax seeds for rotis, smoothies and chutneys.",
+    "description": "Golden-brown flax seeds for rotis, smoothies and chutneys. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "flax-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 31,
+        "mrp": 35,
+        "stock": 63,
+        "reserved": 0
+      },
+      {
+        "id": "flax-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 70,
+        "mrp": 80,
+        "stock": 49,
+        "reserved": 0
+      },
+      {
+        "id": "flax-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 133,
+        "mrp": 150,
+        "stock": 46,
+        "reserved": 0
+      },
+      {
+        "id": "flax-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 252,
+        "mrp": 280,
+        "stock": 42,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 84,
+    "popularity": 62,
+    "createdAt": "2026-10-24T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": "100% Flax Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "slug": "white-sesame-seeds",
+    "name": "White Sesame Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#e8dcc0",
+    "short": "Fragrant hulled sesame for sweets, gravies and toppings.",
+    "description": "Fragrant hulled sesame for sweets, gravies and toppings. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "white-sesame-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 33,
+        "stock": 58,
+        "reserved": 0
+      },
+      {
+        "id": "white-sesame-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 75,
+        "stock": 27,
+        "reserved": 0
+      },
+      {
+        "id": "white-sesame-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 143,
+        "stock": 17,
+        "reserved": 0
+      },
+      {
+        "id": "white-sesame-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 270,
+        "stock": 25,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 35,
+    "popularity": 96,
+    "createdAt": "2026-09-28T20:47:34.102Z",
+    "featured": true,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": "100% White Sesame Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "slug": "black-sesame-seeds",
+    "name": "Black Sesame Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#2b2b2b",
+    "short": "Deeply nutty black sesame, a traditional favourite.",
+    "description": "Deeply nutty black sesame, a traditional favourite. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "black-sesame-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 35,
+        "stock": 51,
+        "reserved": 0
+      },
+      {
+        "id": "black-sesame-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 80,
+        "stock": 60,
+        "reserved": 0
+      },
+      {
+        "id": "black-sesame-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 152,
+        "stock": 11,
+        "reserved": 0
+      },
+      {
+        "id": "black-sesame-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 288,
+        "stock": 24,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 52,
+    "popularity": 65,
+    "createdAt": "2026-11-10T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": "100% Black Sesame Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p7",
+    "slug": "watermelon-seeds",
+    "name": "Watermelon Seeds",
+    "category": "healthy-seeds",
+    "group": "seeds",
+    "kind": "seed",
+    "color": "#6b4b36",
+    "short": "Cleaned kernels with a gentle, mellow taste.",
+    "description": "Cleaned kernels with a gentle, mellow taste. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "watermelon-seeds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 62,
+        "mrp": 70,
+        "stock": 62,
+        "reserved": 0
+      },
+      {
+        "id": "watermelon-seeds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 140,
+        "mrp": 155,
+        "stock": 11,
+        "reserved": 0
+      },
+      {
+        "id": "watermelon-seeds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 266,
+        "mrp": 300,
+        "stock": 29,
+        "reserved": 0
+      },
+      {
+        "id": "watermelon-seeds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 504,
+        "mrp": 565,
+        "stock": 28,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 85,
+    "popularity": 70,
+    "createdAt": "2026-11-14T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": "100% Watermelon Seeds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "May contain traces of nuts and sesame. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p8",
+    "slug": "almonds",
+    "name": "Almonds (Badam)",
+    "category": "premium-nuts",
+    "group": "nuts",
+    "kind": "nut",
+    "color": "#b8864a",
+    "short": "Crunchy whole almonds, sorted and packed fresh.",
+    "description": "Crunchy whole almonds, sorted and packed fresh. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "almonds-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 110,
+        "stock": 32,
+        "reserved": 0
+      },
+      {
+        "id": "almonds-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 250,
+        "stock": 25,
+        "reserved": 0
+      },
+      {
+        "id": "almonds-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 475,
+        "stock": 29,
+        "reserved": 0
+      },
+      {
+        "id": "almonds-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 900,
+        "stock": 33,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 54,
+    "popularity": 76,
+    "createdAt": "2026-11-06T20:47:34.102Z",
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "high-protein"
+    ],
+    "ingredients": "100% Almonds. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Contains tree nuts. May contain traces of other nuts and peanuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p9",
+    "slug": "cashew-nuts",
+    "name": "Cashew Nuts",
+    "category": "premium-nuts",
+    "group": "nuts",
+    "kind": "nut",
+    "color": "#e3c88f",
+    "short": "Creamy whole cashews, ideal for curries and sweets.",
+    "description": "Creamy whole cashews, ideal for curries and sweets. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "cashew-nuts-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 123,
+        "stock": 62,
+        "reserved": 0
+      },
+      {
+        "id": "cashew-nuts-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 280,
+        "stock": 35,
+        "reserved": 0
+      },
+      {
+        "id": "cashew-nuts-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 532,
+        "stock": 59,
+        "reserved": 0
+      },
+      {
+        "id": "cashew-nuts-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 1008,
+        "stock": 46,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 53,
+    "popularity": 70,
+    "createdAt": "2026-09-12T20:47:34.102Z",
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": "100% Cashew Nuts. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Contains tree nuts. May contain traces of other nuts and peanuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "slug": "pistachios",
+    "name": "Pistachios",
+    "category": "premium-nuts",
+    "group": "nuts",
+    "kind": "nut",
+    "color": "#9aae4f",
+    "short": "Lightly roasted pistachios in shell-free kernels.",
+    "description": "Lightly roasted pistachios in shell-free kernels. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "pistachios-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 158,
+        "mrp": 175,
+        "stock": 3,
+        "reserved": 0
+      },
+      {
+        "id": "pistachios-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 360,
+        "mrp": 405,
+        "stock": 31,
+        "reserved": 0
+      },
+      {
+        "id": "pistachios-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 684,
+        "mrp": 765,
+        "stock": 50,
+        "reserved": 0
+      },
+      {
+        "id": "pistachios-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 1296,
+        "mrp": 1450,
+        "stock": 23,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 40,
+    "popularity": 59,
+    "createdAt": "2026-10-18T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "high-protein"
+    ],
+    "ingredients": "100% Pistachios. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Contains tree nuts. May contain traces of other nuts and peanuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "slug": "walnuts",
+    "name": "Walnut Kernels",
+    "category": "premium-nuts",
+    "group": "nuts",
+    "kind": "nut",
+    "color": "#a9805a",
+    "short": "Light-halves walnut kernels with a buttery bite.",
+    "description": "Light-halves walnut kernels with a buttery bite. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "walnuts-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 132,
+        "stock": 55,
+        "reserved": 0
+      },
+      {
+        "id": "walnuts-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 300,
+        "stock": 60,
+        "reserved": 0
+      },
+      {
+        "id": "walnuts-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 570,
+        "stock": 14,
+        "reserved": 0
+      },
+      {
+        "id": "walnuts-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 1080,
+        "stock": 57,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 44,
+    "popularity": 49,
+    "createdAt": "2026-11-24T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "high-protein"
+    ],
+    "ingredients": "100% Walnut Kernels. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Contains tree nuts. May contain traces of other nuts and peanuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "slug": "mixed-nuts",
+    "name": "Mixed Nuts",
+    "category": "premium-nuts",
+    "group": "nuts",
+    "kind": "nut",
+    "color": "#c49a5b",
+    "short": "A balanced mix of almonds, cashews, walnuts and raisins.",
+    "description": "A balanced mix of almonds, cashews, walnuts and raisins. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "mixed-nuts-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 119,
+        "stock": 67,
+        "reserved": 0
+      },
+      {
+        "id": "mixed-nuts-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 270,
+        "stock": 21,
+        "reserved": 0
+      },
+      {
+        "id": "mixed-nuts-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 513,
+        "stock": 45,
+        "reserved": 0
+      },
+      {
+        "id": "mixed-nuts-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 972,
+        "stock": 16,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 59,
+    "popularity": 48,
+    "createdAt": "2026-08-15T20:47:34.102Z",
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": "100% Mixed Nuts. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Contains tree nuts. May contain traces of other nuts and peanuts. [Placeholder — confirm with client]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p13",
+    "slug": "black-raisins",
+    "name": "Black Raisins",
+    "category": "dry-fruits",
+    "group": "nuts",
+    "kind": "fruit",
+    "color": "#3d1f33",
+    "short": "Sweet seedless black raisins, no added sugar.",
+    "description": "Sweet seedless black raisins, no added sugar. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "black-raisins-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 48,
+        "mrp": 55,
+        "stock": 61,
+        "reserved": 0
+      },
+      {
+        "id": "black-raisins-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 110,
+        "mrp": 125,
+        "stock": 61,
+        "reserved": 0
+      },
+      {
+        "id": "black-raisins-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 209,
+        "mrp": 235,
+        "stock": 61,
+        "reserved": 0
+      },
+      {
+        "id": "black-raisins-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 396,
+        "mrp": 445,
+        "stock": 62,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 34,
+    "popularity": 40,
+    "createdAt": "2026-11-04T20:47:34.102Z",
+    "featured": true,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "no-added-sugar"
+    ],
+    "ingredients": "100% Black Raisins. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p14",
+    "slug": "dates",
+    "name": "Dates (Khajur)",
+    "category": "dry-fruits",
+    "group": "nuts",
+    "kind": "fruit",
+    "color": "#5a3220",
+    "short": "Soft, naturally sweet dates for any time of day.",
+    "description": "Soft, naturally sweet dates for any time of day. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "dates-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 57,
+        "stock": 12,
+        "reserved": 0
+      },
+      {
+        "id": "dates-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 130,
+        "stock": 8,
+        "reserved": 0
+      },
+      {
+        "id": "dates-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 247,
+        "stock": 45,
+        "reserved": 0
+      },
+      {
+        "id": "dates-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 468,
+        "stock": 21,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 51,
+    "popularity": 81,
+    "createdAt": "2026-11-05T20:47:34.102Z",
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "no-added-sugar"
+    ],
+    "ingredients": "100% Dates. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p15",
+    "slug": "dried-figs",
+    "name": "Dried Figs (Anjeer)",
+    "category": "dry-fruits",
+    "group": "nuts",
+    "kind": "fruit",
+    "color": "#7b5a4a",
+    "short": "Chewy sun-dried figs with a honeyed taste.",
+    "description": "Chewy sun-dried figs with a honeyed taste. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "dried-figs-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 101,
+        "stock": 60,
+        "reserved": 0
+      },
+      {
+        "id": "dried-figs-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 230,
+        "stock": 0,
+        "reserved": 0
+      },
+      {
+        "id": "dried-figs-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 437,
+        "stock": 30,
+        "reserved": 0
+      },
+      {
+        "id": "dried-figs-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 828,
+        "stock": 61,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 51,
+    "popularity": 40,
+    "createdAt": "2026-08-16T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "no-added-sugar"
+    ],
+    "ingredients": "100% Dried Figs. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p16",
+    "slug": "moringa-powder",
+    "name": "Moringa Powder",
+    "category": "herbal-powders",
+    "group": "herbal",
+    "kind": "powder",
+    "color": "#4d7a2c",
+    "short": "Fine drumstick-leaf powder for soups, dosa batter and smoothies.",
+    "description": "Fine drumstick-leaf powder for soups, dosa batter and smoothies. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "moringa-powder-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 42,
+        "mrp": 45,
+        "stock": 46,
+        "reserved": 0
+      },
+      {
+        "id": "moringa-powder-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 95,
+        "mrp": 105,
+        "stock": 63,
+        "reserved": 0
+      },
+      {
+        "id": "moringa-powder-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 181,
+        "mrp": 205,
+        "stock": 9,
+        "reserved": 0
+      },
+      {
+        "id": "moringa-powder-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 342,
+        "mrp": 385,
+        "stock": 62,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 89,
+    "popularity": 73,
+    "createdAt": "2026-09-13T20:47:34.102Z",
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "traditional"
+    ],
+    "ingredients": "100% Moringa Powder. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p17",
+    "slug": "amla-powder",
+    "name": "Amla Powder",
+    "category": "herbal-powders",
+    "group": "herbal",
+    "kind": "powder",
+    "color": "#8a8a3a",
+    "short": "Tangy gooseberry powder, a traditional kitchen staple.",
+    "description": "Tangy gooseberry powder, a traditional kitchen staple. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "amla-powder-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 40,
+        "stock": 23,
+        "reserved": 0
+      },
+      {
+        "id": "amla-powder-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 90,
+        "stock": 21,
+        "reserved": 0
+      },
+      {
+        "id": "amla-powder-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 171,
+        "stock": 20,
+        "reserved": 0
+      },
+      {
+        "id": "amla-powder-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 324,
+        "stock": 41,
+        "reserved": 0
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 73,
+    "popularity": 82,
+    "createdAt": "2026-09-09T20:47:34.102Z",
+    "featured": true,
+    "bestseller": false,
+    "isNew": false,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "traditional"
+    ],
+    "ingredients": "100% Amla Powder. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p18",
+    "slug": "curry-leaf-powder",
+    "name": "Curry Leaf Powder",
+    "category": "herbal-powders",
+    "group": "herbal",
+    "kind": "powder",
+    "color": "#2f5a2a",
+    "short": "Aromatic karuveppilai powder to mix with rice or idli.",
+    "description": "Aromatic karuveppilai powder to mix with rice or idli. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "curry-leaf-powder-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 35,
+        "stock": 37,
+        "reserved": 0
+      },
+      {
+        "id": "curry-leaf-powder-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 80,
+        "stock": 9,
+        "reserved": 0
+      },
+      {
+        "id": "curry-leaf-powder-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 152,
+        "stock": 14,
+        "reserved": 0
+      },
+      {
+        "id": "curry-leaf-powder-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 288,
+        "stock": 63,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 67,
+    "popularity": 93,
+    "createdAt": "2026-11-29T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "traditional"
+    ],
+    "ingredients": "100% Curry Leaf Powder. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p19",
+    "slug": "tulsi-powder",
+    "name": "Tulsi Powder",
+    "category": "herbal-powders",
+    "group": "herbal",
+    "kind": "powder",
+    "color": "#42693a",
+    "short": "Dried holy basil leaf powder for herbal infusions.",
+    "description": "Dried holy basil leaf powder for herbal infusions. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "tulsi-powder-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 37,
+        "mrp": 40,
+        "stock": 60,
+        "reserved": 0
+      },
+      {
+        "id": "tulsi-powder-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 85,
+        "mrp": 95,
+        "stock": 59,
+        "reserved": 0
+      },
+      {
+        "id": "tulsi-powder-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 162,
+        "mrp": 180,
+        "stock": 67,
+        "reserved": 0
+      },
+      {
+        "id": "tulsi-powder-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 306,
+        "mrp": 345,
+        "stock": 65,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 45,
+    "popularity": 54,
+    "createdAt": "2026-09-07T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "traditional"
+    ],
+    "ingredients": "100% Tulsi Powder. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p20",
+    "slug": "palm-jaggery",
+    "name": "Palm Jaggery Powder",
+    "category": "natural-food",
+    "group": "other",
+    "kind": "powder",
+    "color": "#9a6a2a",
+    "short": "Unrefined karupatti powder, a traditional sweetener.",
+    "description": "Unrefined karupatti powder, a traditional sweetener. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "palm-jaggery-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 42,
+        "stock": 60,
+        "reserved": 0
+      },
+      {
+        "id": "palm-jaggery-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 95,
+        "stock": 31,
+        "reserved": 0
+      },
+      {
+        "id": "palm-jaggery-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 181,
+        "stock": 22,
+        "reserved": 0
+      },
+      {
+        "id": "palm-jaggery-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 342,
+        "stock": 32,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 56,
+    "popularity": 61,
+    "createdAt": "2026-09-20T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "no-refined-sugar"
+    ],
+    "ingredients": "100% Palm Jaggery Powder. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p21",
+    "slug": "roasted-makhana",
+    "name": "Roasted Makhana",
+    "category": "healthy-snacks",
+    "group": "other",
+    "kind": "snack",
+    "color": "#e9dfc8",
+    "short": "Light, airy roasted fox nuts with a hint of salt.",
+    "description": "Light, airy roasted fox nuts with a hint of salt. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "roasted-makhana-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 66,
+        "stock": 52,
+        "reserved": 0
+      },
+      {
+        "id": "roasted-makhana-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 150,
+        "stock": 28,
+        "reserved": 0
+      },
+      {
+        "id": "roasted-makhana-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 285,
+        "stock": 51,
+        "reserved": 0
+      },
+      {
+        "id": "roasted-makhana-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 540,
+        "stock": 33,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 36,
+    "popularity": 99,
+    "createdAt": "2026-08-06T20:47:34.102Z",
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "visible": true,
+    "tags": [
+      "vegan",
+      "gluten-free"
+    ],
+    "ingredients": "100% Roasted Makhana. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  },
+  {
+    "id": "p22",
+    "slug": "seed-nut-trail-mix",
+    "name": "Seed & Nut Trail Mix",
+    "category": "healthy-snacks",
+    "group": "other",
+    "kind": "snack",
+    "color": "#a67c3d",
+    "short": "Seeds, nuts and raisins for on-the-go energy.",
+    "description": "Seeds, nuts and raisins for on-the-go energy. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
+    "images": [],
+    "variants": [
+      {
+        "id": "seed-nut-trail-mix-100",
+        "label": "100 g",
+        "grams": 100,
+        "price": 84,
+        "mrp": 95,
+        "stock": 45,
+        "reserved": 0
+      },
+      {
+        "id": "seed-nut-trail-mix-250",
+        "label": "250 g",
+        "grams": 250,
+        "price": 190,
+        "mrp": 215,
+        "stock": 60,
+        "reserved": 0
+      },
+      {
+        "id": "seed-nut-trail-mix-500",
+        "label": "500 g",
+        "grams": 500,
+        "price": 361,
+        "mrp": 405,
+        "stock": 63,
+        "reserved": 0
+      },
+      {
+        "id": "seed-nut-trail-mix-1k",
+        "label": "1 kg",
+        "grams": 1000,
+        "price": 684,
+        "mrp": 765,
+        "stock": 19,
+        "reserved": 0
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 22,
+    "popularity": 69,
+    "createdAt": "2026-09-28T20:47:34.102Z",
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "visible": true,
+    "tags": [
+      "vegan"
+    ],
+    "ingredients": "100% Seed & Nut Trail Mix. No added preservatives or colours. (Demo — to be verified by client.)",
+    "nutrition": "Nutritional information per 100 g: [placeholder — to be supplied from client lab report].",
+    "storage": "Store in a cool, dry place in an airtight container. Keep away from direct sunlight and moisture.",
+    "usage": "Add to salads, smoothies, breakfast bowls, curries or enjoy on its own. (Demo suggestion.)",
+    "allergens": "Allergen details to be confirmed by client. [Placeholder]",
+    "faqs": [
+      {
+        "q": "How should I store this product?",
+        "a": "Keep it in an airtight container in a cool, dry place."
+      },
+      {
+        "q": "Is this product available in bulk?",
+        "a": "Yes — please use the Bulk Orders page or WhatsApp us for bulk enquiries (demo answer)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "code": "WELCOME10",
+    "type": "percent",
+    "value": 10,
+    "minOrder": 0,
+    "active": true,
+    "description": "10% off your order"
+  },
+  {
+    "code": "NAYAM50",
+    "type": "flat",
+    "value": 50,
+    "minOrder": 299,
+    "active": true,
+    "description": "₹50 off orders above ₹299"
+  },
+  {
+    "code": "SEEDS5",
+    "type": "percent",
+    "value": 5,
+    "minOrder": 0,
+    "active": true,
+    "description": "5% off on seeds & combos"
+  },
+  {
+    "code": "EXPIRED20",
+    "type": "percent",
+    "value": 20,
+    "minOrder": 0,
+    "active": false,
+    "description": "Disabled demo coupon (for testing errors)"
+  }
+]

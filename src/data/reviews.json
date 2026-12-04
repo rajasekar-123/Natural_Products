@@ -1,0 +1,452 @@
+[
+  {
+    "id": "r0-0",
+    "productId": "p-combo",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-30T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r0-1",
+    "productId": "p-combo",
+    "author": "Karthik (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-21T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r1-0",
+    "productId": "p-combo2",
+    "author": "Karthik (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-29T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r1-1",
+    "productId": "p-combo2",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-20T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r2-0",
+    "productId": "p-hamper",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-28T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r2-1",
+    "productId": "p-hamper",
+    "author": "Arun (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-19T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r3-0",
+    "productId": "p1",
+    "author": "Arun (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-27T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r3-1",
+    "productId": "p1",
+    "author": "Divya (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-18T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r4-0",
+    "productId": "p2",
+    "author": "Divya (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-26T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r4-1",
+    "productId": "p2",
+    "author": "Suresh (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-17T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r5-0",
+    "productId": "p3",
+    "author": "Suresh (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-25T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r5-1",
+    "productId": "p3",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-16T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r6-0",
+    "productId": "p4",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-24T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r6-1",
+    "productId": "p4",
+    "author": "Karthik (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-15T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r7-0",
+    "productId": "p5",
+    "author": "Karthik (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-23T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r7-1",
+    "productId": "p5",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-14T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r8-0",
+    "productId": "p6",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-22T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r8-1",
+    "productId": "p6",
+    "author": "Arun (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-13T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r9-0",
+    "productId": "p7",
+    "author": "Arun (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-21T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r9-1",
+    "productId": "p7",
+    "author": "Divya (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-12T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r10-0",
+    "productId": "p8",
+    "author": "Divya (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-20T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r10-1",
+    "productId": "p8",
+    "author": "Suresh (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-11T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r11-0",
+    "productId": "p9",
+    "author": "Suresh (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-19T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r11-1",
+    "productId": "p9",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-10T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r12-0",
+    "productId": "p10",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-18T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r12-1",
+    "productId": "p10",
+    "author": "Karthik (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-09T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r13-0",
+    "productId": "p11",
+    "author": "Karthik (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-17T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r13-1",
+    "productId": "p11",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-08T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r14-0",
+    "productId": "p12",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-16T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r14-1",
+    "productId": "p12",
+    "author": "Arun (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-07T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r15-0",
+    "productId": "p13",
+    "author": "Arun (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-15T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r15-1",
+    "productId": "p13",
+    "author": "Divya (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-06T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r16-0",
+    "productId": "p14",
+    "author": "Divya (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-14T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r16-1",
+    "productId": "p14",
+    "author": "Suresh (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-05T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r17-0",
+    "productId": "p15",
+    "author": "Suresh (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-13T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r17-1",
+    "productId": "p15",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-04T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r18-0",
+    "productId": "p16",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-12T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r18-1",
+    "productId": "p16",
+    "author": "Karthik (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-03T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r19-0",
+    "productId": "p17",
+    "author": "Karthik (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-11-11T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r19-1",
+    "productId": "p17",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-02T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r20-0",
+    "productId": "p18",
+    "author": "Meena (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-11-10T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r20-1",
+    "productId": "p18",
+    "author": "Arun (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-01T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r21-0",
+    "productId": "p19",
+    "author": "Arun (demo)",
+    "rating": 4,
+    "text": "Delivery was quick.",
+    "createdAt": "2026-11-09T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r21-1",
+    "productId": "p19",
+    "author": "Divya (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-10-31T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r22-0",
+    "productId": "p20",
+    "author": "Divya (demo)",
+    "rating": 5,
+    "text": "Crunchy and tasty.",
+    "createdAt": "2026-11-08T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r22-1",
+    "productId": "p20",
+    "author": "Suresh (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-10-30T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r23-0",
+    "productId": "p21",
+    "author": "Suresh (demo)",
+    "rating": 4,
+    "text": "Value for money.",
+    "createdAt": "2026-11-07T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r23-1",
+    "productId": "p21",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Nicely packed, will order again.",
+    "createdAt": "2026-10-29T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r24-0",
+    "productId": "p22",
+    "author": "Priya (demo)",
+    "rating": 5,
+    "text": "Great quality and fresh.",
+    "createdAt": "2026-11-06T20:47:34.102Z",
+    "demo": true
+  },
+  {
+    "id": "r24-1",
+    "productId": "p22",
+    "author": "Karthik (demo)",
+    "rating": 4,
+    "text": "Good taste, slightly pricey.",
+    "createdAt": "2026-10-28T20:47:34.102Z",
+    "demo": true
+  }
+]

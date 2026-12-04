@@ -1,0 +1,158 @@
+[
+  {
+    "id": "u1",
+    "name": "Demo Customer",
+    "email": "demo@nayam.demo",
+    "mobile": "9840010000",
+    "joinedAt": "2026-10-04T20:47:34.102Z",
+    "segment": "VIP",
+    "addresses": [
+      {
+        "id": "a0",
+        "type": "Home",
+        "house": "12",
+        "street": "Gandhi Street",
+        "landmark": "Near temple",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "pincode": "600028",
+        "isDefault": true
+      }
+    ],
+    "notifications": {
+      "orderUpdates": true,
+      "offers": true,
+      "newsletter": true
+    }
+  },
+  {
+    "id": "u2",
+    "name": "Karthik Subramanian",
+    "email": "karthik@example.com",
+    "mobile": "9840011111",
+    "joinedAt": "2026-10-12T20:47:34.102Z",
+    "segment": "Regular",
+    "addresses": [
+      {
+        "id": "a1",
+        "type": "Home",
+        "house": "13",
+        "street": "Gandhi Street",
+        "landmark": "Near temple",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "pincode": "641002",
+        "isDefault": true
+      }
+    ],
+    "notifications": {
+      "orderUpdates": true,
+      "offers": false,
+      "newsletter": true
+    }
+  },
+  {
+    "id": "u3",
+    "name": "Meena Lakshmi",
+    "email": "meena@example.com",
+    "mobile": "9840012222",
+    "joinedAt": "2026-10-20T20:47:34.102Z",
+    "segment": "New",
+    "addresses": [
+      {
+        "id": "a2",
+        "type": "Home",
+        "house": "14",
+        "street": "Gandhi Street",
+        "landmark": "Near temple",
+        "city": "Madurai",
+        "state": "Tamil Nadu",
+        "pincode": "625001",
+        "isDefault": true
+      }
+    ],
+    "notifications": {
+      "orderUpdates": true,
+      "offers": true,
+      "newsletter": true
+    }
+  },
+  {
+    "id": "u4",
+    "name": "Arun Kumar",
+    "email": "arun@example.com",
+    "mobile": "9840013333",
+    "joinedAt": "2026-10-28T20:47:34.102Z",
+    "segment": "Regular",
+    "addresses": [
+      {
+        "id": "a3",
+        "type": "Home",
+        "house": "15",
+        "street": "Gandhi Street",
+        "landmark": "Near temple",
+        "city": "Tiruchirappalli",
+        "state": "Tamil Nadu",
+        "pincode": "620001",
+        "isDefault": true
+      }
+    ],
+    "notifications": {
+      "orderUpdates": true,
+      "offers": false,
+      "newsletter": true
+    }
+  },
+  {
+    "id": "u5",
+    "name": "Divya Bharathi",
+    "email": "divya@example.com",
+    "mobile": "9840014444",
+    "joinedAt": "2026-11-05T20:47:34.102Z",
+    "segment": "At risk",
+    "addresses": [
+      {
+        "id": "a4",
+        "type": "Home",
+        "house": "16",
+        "street": "Gandhi Street",
+        "landmark": "Near temple",
+        "city": "Salem",
+        "state": "Tamil Nadu",
+        "pincode": "636001",
+        "isDefault": true
+      }
+    ],
+    "notifications": {
+      "orderUpdates": true,
+      "offers": true,
+      "newsletter": true
+    }
+  },
+  {
+    "id": "u6",
+    "name": "Suresh Babu",
+    "email": "suresh@example.com",
+    "mobile": "9840015555",
+    "joinedAt": "2026-11-13T20:47:34.102Z",
+    "segment": "New",
+    "addresses": [
+      {
+        "id": "a5",
+        "type": "Home",
+        "house": "17",
+        "street": "Gandhi Street",
+        "landmark": "Near temple",
+        "city": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "pincode": "627001",
+        "isDefault": true
+      }
+    ],
+    "notifications": {
+      "orderUpdates": true,
+      "offers": false,
+      "newsletter": true
+    }
+  }
+]

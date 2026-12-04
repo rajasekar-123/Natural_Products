@@ -1,0 +1,66 @@
+[
+  {
+    "id": "c1",
+    "slug": "healthy-seeds",
+    "name": "Healthy Seeds",
+    "group": "seeds",
+    "blurb": "Everyday superfood seeds",
+    "color": "#7a8f3a"
+  },
+  {
+    "id": "c2",
+    "slug": "premium-nuts",
+    "name": "Premium Nuts",
+    "group": "nuts",
+    "blurb": "Crunchy, wholesome nuts",
+    "color": "#b07a3c"
+  },
+  {
+    "id": "c3",
+    "slug": "dry-fruits",
+    "name": "Dry Fruits",
+    "group": "nuts",
+    "blurb": "Naturally sweet dried fruits",
+    "color": "#6b2f3a"
+  },
+  {
+    "id": "c4",
+    "slug": "herbal-powders",
+    "name": "Herbal Powders",
+    "group": "herbal",
+    "blurb": "Traditional herbal powders",
+    "color": "#3f6b2c"
+  },
+  {
+    "id": "c5",
+    "slug": "natural-food",
+    "name": "Natural Food Products",
+    "group": "other",
+    "blurb": "Honest pantry staples",
+    "color": "#a8742a"
+  },
+  {
+    "id": "c6",
+    "slug": "combo-packs",
+    "name": "Combo Packs",
+    "group": "combo",
+    "blurb": "Curated value bundles",
+    "color": "#064E3B"
+  },
+  {
+    "id": "c7",
+    "slug": "healthy-snacks",
+    "name": "Healthy Snacks",
+    "group": "other",
+    "blurb": "Guilt-free snacking",
+    "color": "#c27b3d"
+  },
+  {
+    "id": "c8",
+    "slug": "gift-hampers",
+    "name": "Gift Hampers",
+    "group": "combo",
+    "blurb": "Thoughtful gifting",
+    "color": "#8a2f4b"
+  }
+]

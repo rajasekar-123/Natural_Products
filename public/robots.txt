@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+# Prototype is non-indexable until the production site is approved.
+# Sitemap: https://example.com/sitemap.xml
