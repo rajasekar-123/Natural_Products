@@ -9,7 +9,13 @@
     "color": "#064E3B",
     "short": "Pumpkin, Chia, Sunflower, Flax and White Sesame seeds — 250 g each.",
     "description": "Five everyday superfood seeds in one value pack: Pumpkin Seeds 250 g, Chia Seeds 250 g, Sunflower Seeds 250 g, Flax Seeds 250 g and White Sesame Seeds 250 g. Total 1.250 KG. Free shipping across Tamil Nadu.",
-    "images": [],
+    "images": [
+      "/products/pumpkin-seeds-1.jpg",
+      "/products/chia-seeds-1.jpg",
+      "/products/sunflower-seeds-1.jpg",
+      "/products/flax-seeds-1.jpg",
+      "/products/white-sesame-seeds-1.jpg"
+    ],
     "variants": [
       {
         "id": "5-seeds-combo-1250",
@@ -23,7 +29,7 @@
     "rating": 4.8,
     "reviewCount": 64,
     "popularity": 99,
-    "createdAt": "2026-11-30T20:47:34.102Z",
+    "createdAt": "2026-12-01T05:37:44.538Z",
     "featured": true,
     "bestseller": true,
     "isNew": true,
@@ -67,7 +73,10 @@
     "color": "#8a5a2b",
     "short": "Almonds, cashews and walnuts — 200 g each. (Demo product)",
     "description": "Almonds, cashews and walnuts — 200 g each. (Demo product) Contents and pricing are illustrative until verified by the client.",
-    "images": [],
+    "images": [
+      "/products/nuts-trial-combo-1.jpg",
+      "/products/almonds-1.jpg"
+    ],
     "variants": [
       {
         "id": "nuts-trial-combo-std",
@@ -82,7 +91,7 @@
     "rating": 4.6,
     "reviewCount": 18,
     "popularity": 70,
-    "createdAt": "2026-11-23T20:47:34.102Z",
+    "createdAt": "2026-11-24T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": true,
@@ -119,7 +128,11 @@
     "color": "#8a2f4b",
     "short": "Dates, nuts, raisins and seeds in a gift-ready box. (Demo product)",
     "description": "Dates, nuts, raisins and seeds in a gift-ready box. (Demo product) Contents and pricing are illustrative until verified by the client.",
-    "images": [],
+    "images": [
+      "/products/mixed-nuts-3.jpg",
+      "/products/dates-1.jpg",
+      "/products/black-raisins-1.jpg"
+    ],
     "variants": [
       {
         "id": "festive-gift-hamper-std",
@@ -134,7 +147,7 @@
     "rating": 4.6,
     "reviewCount": 18,
     "popularity": 62,
-    "createdAt": "2026-11-22T20:47:34.102Z",
+    "createdAt": "2026-11-23T05:37:44.538Z",
     "featured": true,
     "bestseller": false,
     "isNew": false,
@@ -171,7 +184,10 @@
     "color": "#6f8f2e",
     "short": "Crisp green pepitas, perfect for salads and snacking.",
     "description": "Crisp green pepitas, perfect for salads and snacking. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/pumpkin-seeds-1.jpg",
+      "/products/pumpkin-seeds-2.jpg"
+    ],
     "variants": [
       {
         "id": "pumpkin-seeds-100",
@@ -213,7 +229,7 @@
     "rating": 4.7,
     "reviewCount": 54,
     "popularity": 59,
-    "createdAt": "2026-09-04T20:47:34.102Z",
+    "createdAt": "2026-09-05T05:37:44.538Z",
     "featured": true,
     "bestseller": true,
     "isNew": false,
@@ -248,7 +264,11 @@
     "color": "#3a3a3a",
     "short": "Tiny seeds that thicken puddings, smoothies and drinks.",
     "description": "Tiny seeds that thicken puddings, smoothies and drinks. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/chia-seeds-1.jpg",
+      "/products/chia-seeds-2.jpg",
+      "/products/chia-seeds-3.jpg"
+    ],
     "variants": [
       {
         "id": "chia-seeds-100",
@@ -286,7 +306,7 @@
     "rating": 4.7,
     "reviewCount": 31,
     "popularity": 62,
-    "createdAt": "2026-09-10T20:47:34.102Z",
+    "createdAt": "2026-09-11T05:37:44.538Z",
     "featured": false,
     "bestseller": true,
     "isNew": false,
@@ -321,7 +341,10 @@
     "color": "#b99a3b",
     "short": "Mild, nutty kernels for everyday sprinkling.",
     "description": "Mild, nutty kernels for everyday sprinkling. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/sunflower-seeds-1.jpg",
+      "/products/sunflower-seeds-2.jpg"
+    ],
     "variants": [
       {
         "id": "sunflower-seeds-100",
@@ -359,7 +382,7 @@
     "rating": 4.8,
     "reviewCount": 76,
     "popularity": 47,
-    "createdAt": "2026-10-03T20:47:34.102Z",
+    "createdAt": "2026-10-04T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -394,7 +417,10 @@
     "color": "#8b5a2b",
     "short": "Golden-brown flax seeds for rotis, smoothies and chutneys.",
     "description": "Golden-brown flax seeds for rotis, smoothies and chutneys. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/flax-seeds-1.jpg",
+      "/products/flax-seeds-2.jpg"
+    ],
     "variants": [
       {
         "id": "flax-seeds-100",
@@ -436,7 +462,7 @@
     "rating": 4.8,
     "reviewCount": 84,
     "popularity": 62,
-    "createdAt": "2026-10-24T20:47:34.102Z",
+    "createdAt": "2026-10-25T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -471,7 +497,10 @@
     "color": "#e8dcc0",
     "short": "Fragrant hulled sesame for sweets, gravies and toppings.",
     "description": "Fragrant hulled sesame for sweets, gravies and toppings. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/white-sesame-seeds-1.jpg",
+      "/products/white-sesame-seeds-2.jpg"
+    ],
     "variants": [
       {
         "id": "white-sesame-seeds-100",
@@ -509,7 +538,7 @@
     "rating": 4.4,
     "reviewCount": 35,
     "popularity": 96,
-    "createdAt": "2026-09-28T20:47:34.102Z",
+    "createdAt": "2026-09-29T05:37:44.538Z",
     "featured": true,
     "bestseller": false,
     "isNew": false,
@@ -544,7 +573,11 @@
     "color": "#2b2b2b",
     "short": "Deeply nutty black sesame, a traditional favourite.",
     "description": "Deeply nutty black sesame, a traditional favourite. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/black-sesame-seeds-1.jpg",
+      "/products/black-sesame-seeds-2.jpg",
+      "/products/black-sesame-seeds-3.jpg"
+    ],
     "variants": [
       {
         "id": "black-sesame-seeds-100",
@@ -582,7 +615,7 @@
     "rating": 4.5,
     "reviewCount": 52,
     "popularity": 65,
-    "createdAt": "2026-11-10T20:47:34.102Z",
+    "createdAt": "2026-11-11T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -616,7 +649,10 @@
     "color": "#6b4b36",
     "short": "Cleaned kernels with a gentle, mellow taste.",
     "description": "Cleaned kernels with a gentle, mellow taste. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/watermelon-seeds-1.jpg",
+      "/products/watermelon-seeds-2.jpg"
+    ],
     "variants": [
       {
         "id": "watermelon-seeds-100",
@@ -658,7 +694,7 @@
     "rating": 4.6,
     "reviewCount": 85,
     "popularity": 70,
-    "createdAt": "2026-11-14T20:47:34.102Z",
+    "createdAt": "2026-11-15T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -692,7 +728,10 @@
     "color": "#b8864a",
     "short": "Crunchy whole almonds, sorted and packed fresh.",
     "description": "Crunchy whole almonds, sorted and packed fresh. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/almonds-1.jpg",
+      "/products/almonds-2.jpg"
+    ],
     "variants": [
       {
         "id": "almonds-100",
@@ -730,7 +769,7 @@
     "rating": 4.3,
     "reviewCount": 54,
     "popularity": 76,
-    "createdAt": "2026-11-06T20:47:34.102Z",
+    "createdAt": "2026-11-07T05:37:44.538Z",
     "featured": true,
     "bestseller": true,
     "isNew": false,
@@ -765,7 +804,11 @@
     "color": "#e3c88f",
     "short": "Creamy whole cashews, ideal for curries and sweets.",
     "description": "Creamy whole cashews, ideal for curries and sweets. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/cashew-nuts-1.jpg",
+      "/products/cashew-nuts-2.jpg",
+      "/products/cashew-nuts-3.jpg"
+    ],
     "variants": [
       {
         "id": "cashew-nuts-100",
@@ -803,7 +846,7 @@
     "rating": 4.6,
     "reviewCount": 53,
     "popularity": 70,
-    "createdAt": "2026-09-12T20:47:34.102Z",
+    "createdAt": "2026-09-13T05:37:44.538Z",
     "featured": true,
     "bestseller": true,
     "isNew": false,
@@ -837,7 +880,10 @@
     "color": "#9aae4f",
     "short": "Lightly roasted pistachios in shell-free kernels.",
     "description": "Lightly roasted pistachios in shell-free kernels. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/pistachios-1.jpg",
+      "/products/pistachios-2.jpg"
+    ],
     "variants": [
       {
         "id": "pistachios-100",
@@ -879,7 +925,7 @@
     "rating": 4.5,
     "reviewCount": 40,
     "popularity": 59,
-    "createdAt": "2026-10-18T20:47:34.102Z",
+    "createdAt": "2026-10-19T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -914,7 +960,11 @@
     "color": "#a9805a",
     "short": "Light-halves walnut kernels with a buttery bite.",
     "description": "Light-halves walnut kernels with a buttery bite. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/walnuts-1.jpg",
+      "/products/walnuts-2.jpg",
+      "/products/walnuts-3.jpg"
+    ],
     "variants": [
       {
         "id": "walnuts-100",
@@ -952,7 +1002,7 @@
     "rating": 4.1,
     "reviewCount": 44,
     "popularity": 49,
-    "createdAt": "2026-11-24T20:47:34.102Z",
+    "createdAt": "2026-11-25T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -987,7 +1037,11 @@
     "color": "#c49a5b",
     "short": "A balanced mix of almonds, cashews, walnuts and raisins.",
     "description": "A balanced mix of almonds, cashews, walnuts and raisins. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/mixed-nuts-1.jpg",
+      "/products/mixed-nuts-2.jpg",
+      "/products/mixed-nuts-3.jpg"
+    ],
     "variants": [
       {
         "id": "mixed-nuts-100",
@@ -1025,7 +1079,7 @@
     "rating": 4.4,
     "reviewCount": 59,
     "popularity": 48,
-    "createdAt": "2026-08-15T20:47:34.102Z",
+    "createdAt": "2026-08-16T05:37:44.538Z",
     "featured": false,
     "bestseller": true,
     "isNew": false,
@@ -1059,7 +1113,10 @@
     "color": "#3d1f33",
     "short": "Sweet seedless black raisins, no added sugar.",
     "description": "Sweet seedless black raisins, no added sugar. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/black-raisins-1.jpg",
+      "/products/black-raisins-2.jpg"
+    ],
     "variants": [
       {
         "id": "black-raisins-100",
@@ -1101,7 +1158,7 @@
     "rating": 4.7,
     "reviewCount": 34,
     "popularity": 40,
-    "createdAt": "2026-11-04T20:47:34.102Z",
+    "createdAt": "2026-11-05T05:37:44.538Z",
     "featured": true,
     "bestseller": false,
     "isNew": false,
@@ -1136,7 +1193,10 @@
     "color": "#5a3220",
     "short": "Soft, naturally sweet dates for any time of day.",
     "description": "Soft, naturally sweet dates for any time of day. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/dates-1.jpg",
+      "/products/dates-2.jpg"
+    ],
     "variants": [
       {
         "id": "dates-100",
@@ -1174,7 +1234,7 @@
     "rating": 4.7,
     "reviewCount": 51,
     "popularity": 81,
-    "createdAt": "2026-11-05T20:47:34.102Z",
+    "createdAt": "2026-11-06T05:37:44.538Z",
     "featured": false,
     "bestseller": true,
     "isNew": false,
@@ -1209,7 +1269,10 @@
     "color": "#7b5a4a",
     "short": "Chewy sun-dried figs with a honeyed taste.",
     "description": "Chewy sun-dried figs with a honeyed taste. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/dried-figs-1.jpg",
+      "/products/dried-figs-2.jpg"
+    ],
     "variants": [
       {
         "id": "dried-figs-100",
@@ -1247,7 +1310,7 @@
     "rating": 4.1,
     "reviewCount": 51,
     "popularity": 40,
-    "createdAt": "2026-08-16T20:47:34.102Z",
+    "createdAt": "2026-08-17T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": false,
@@ -1282,7 +1345,10 @@
     "color": "#4d7a2c",
     "short": "Fine drumstick-leaf powder for soups, dosa batter and smoothies.",
     "description": "Fine drumstick-leaf powder for soups, dosa batter and smoothies. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/moringa-powder-1.jpg",
+      "/products/moringa-powder-2.jpg"
+    ],
     "variants": [
       {
         "id": "moringa-powder-100",
@@ -1324,7 +1390,7 @@
     "rating": 4.2,
     "reviewCount": 89,
     "popularity": 73,
-    "createdAt": "2026-09-13T20:47:34.102Z",
+    "createdAt": "2026-09-14T05:37:44.538Z",
     "featured": false,
     "bestseller": true,
     "isNew": false,
@@ -1359,7 +1425,10 @@
     "color": "#8a8a3a",
     "short": "Tangy gooseberry powder, a traditional kitchen staple.",
     "description": "Tangy gooseberry powder, a traditional kitchen staple. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/amla-powder-1.jpg",
+      "/products/amla-powder-2.jpg"
+    ],
     "variants": [
       {
         "id": "amla-powder-100",
@@ -1397,7 +1466,7 @@
     "rating": 4,
     "reviewCount": 73,
     "popularity": 82,
-    "createdAt": "2026-09-09T20:47:34.102Z",
+    "createdAt": "2026-09-10T05:37:44.538Z",
     "featured": true,
     "bestseller": false,
     "isNew": false,
@@ -1432,7 +1501,10 @@
     "color": "#2f5a2a",
     "short": "Aromatic karuveppilai powder to mix with rice or idli.",
     "description": "Aromatic karuveppilai powder to mix with rice or idli. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/curry-leaf-powder-1.jpg",
+      "/products/curry-leaf-powder-2.jpg"
+    ],
     "variants": [
       {
         "id": "curry-leaf-powder-100",
@@ -1470,7 +1542,7 @@
     "rating": 4.1,
     "reviewCount": 67,
     "popularity": 93,
-    "createdAt": "2026-11-29T20:47:34.102Z",
+    "createdAt": "2026-11-30T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": true,
@@ -1505,7 +1577,10 @@
     "color": "#42693a",
     "short": "Dried holy basil leaf powder for herbal infusions.",
     "description": "Dried holy basil leaf powder for herbal infusions. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/tulsi-powder-1.jpg",
+      "/products/tulsi-powder-2.jpg"
+    ],
     "variants": [
       {
         "id": "tulsi-powder-100",
@@ -1547,7 +1622,7 @@
     "rating": 4.7,
     "reviewCount": 45,
     "popularity": 54,
-    "createdAt": "2026-09-07T20:47:34.102Z",
+    "createdAt": "2026-09-08T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": true,
@@ -1582,7 +1657,11 @@
     "color": "#9a6a2a",
     "short": "Unrefined karupatti powder, a traditional sweetener.",
     "description": "Unrefined karupatti powder, a traditional sweetener. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/palm-jaggery-1.jpg",
+      "/products/palm-jaggery-2.jpg",
+      "/products/palm-jaggery-3.jpg"
+    ],
     "variants": [
       {
         "id": "palm-jaggery-100",
@@ -1620,7 +1699,7 @@
     "rating": 4.8,
     "reviewCount": 56,
     "popularity": 61,
-    "createdAt": "2026-09-20T20:47:34.102Z",
+    "createdAt": "2026-09-21T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": true,
@@ -1655,7 +1734,11 @@
     "color": "#e9dfc8",
     "short": "Light, airy roasted fox nuts with a hint of salt.",
     "description": "Light, airy roasted fox nuts with a hint of salt. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/roasted-makhana-1.jpg",
+      "/products/roasted-makhana-2.jpg",
+      "/products/roasted-makhana-3.jpg"
+    ],
     "variants": [
       {
         "id": "roasted-makhana-100",
@@ -1693,7 +1776,7 @@
     "rating": 4.2,
     "reviewCount": 36,
     "popularity": 99,
-    "createdAt": "2026-08-06T20:47:34.102Z",
+    "createdAt": "2026-08-07T05:37:44.538Z",
     "featured": true,
     "bestseller": false,
     "isNew": true,
@@ -1728,7 +1811,10 @@
     "color": "#a67c3d",
     "short": "Seeds, nuts and raisins for on-the-go energy.",
     "description": "Seeds, nuts and raisins for on-the-go energy. Sourced, cleaned and packed in small batches. (Demo description — final copy pending client approval.)",
-    "images": [],
+    "images": [
+      "/products/seed-nut-trail-mix-1.jpg",
+      "/products/seed-nut-trail-mix-2.jpg"
+    ],
     "variants": [
       {
         "id": "seed-nut-trail-mix-100",
@@ -1770,7 +1856,7 @@
     "rating": 4.6,
     "reviewCount": 22,
     "popularity": 69,
-    "createdAt": "2026-09-28T20:47:34.102Z",
+    "createdAt": "2026-09-29T05:37:44.538Z",
     "featured": false,
     "bestseller": false,
     "isNew": true,

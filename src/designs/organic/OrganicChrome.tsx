@@ -31,7 +31,7 @@ export function OrganicFooter() {
         <div className="col-span-2"><Logo /><p className="text-sm text-muted mt-3 max-w-xs">Simple, wholesome ingredients for a healthier everyday routine.</p></div>
         <FooterLinks />
       </div>
-      <div className="container-x border-t border-line py-5 text-xs text-muted flex flex-wrap gap-x-4 gap-y-1 justify-between"><span>© {new Date().getFullYear()} Nayam Naturals · Client approval prototype (demo content)</span><span><Link className="underline" to={to('/policy/privacy')}>Privacy</Link> · <Link className="underline" to="/admin">Admin demo</Link> · <Link className="underline" to="/">Switch design</Link></span></div>
+      <div className="container-x border-t border-line py-5 text-xs text-muted flex flex-wrap gap-x-4 gap-y-1 justify-between"><span>© {new Date().getFullYear()} Nayam Naturals · Client approval prototype (demo content)</span><span><Link className="underline" to={to('/policy/privacy')}>Privacy</Link> · <Link className="underline" to="/admin">Admin demo</Link></span></div>
     </footer>
   )
 }

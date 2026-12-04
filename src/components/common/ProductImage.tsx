@@ -40,7 +40,7 @@ function Pouch({ p, rnd }: { p: Pick<Product, 'name' | 'color' | 'kind' | 'combo
 
 export const ProductImage = memo(function ProductImage({ product, view = 0, className = '' }: { product: Pick<Product, 'id' | 'name' | 'color' | 'kind' | 'images' | 'comboItems'>; view?: number; className?: string }) {
   const custom = product.images?.[view] ?? (view > 0 ? undefined : undefined)
-  if (product.images?.length && view < product.images.length) return <img src={product.images[view]} alt={product.name} loading="lazy" className={`w-full h-full object-cover ${className}`} />
+  if (product.images?.length) return <img src={product.images[view % product.images.length]} alt={`${product.name} product photo`} loading="lazy" decoding="async" className={`w-full h-full object-cover ${className}`} />
   const rnd = prng(hash(product.id) + view * 97)
   const bgs = ['#f3ecd9', '#e6ecd9', '#efe4d2', '#e9efe9']
   const bg = bgs[(hash(product.id) + view) % bgs.length]

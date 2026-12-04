@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
-import { Heart, ShoppingBag, User, Menu, Search, Home, LayoutGrid, ChevronDown, X } from 'lucide-react'
+import { Heart, ShoppingBag, User, Menu, Search, Home, LayoutGrid } from 'lucide-react'
 import { useTo, useCustomer, useDesign } from '@/hooks'
 import { useCartStore } from '@/stores/cartStore'
 import { useWishlistStore } from '@/stores/wishlistStore'
@@ -38,7 +38,7 @@ export function NavItems({ className = '', itemClass = '' }: { className?: strin
           <li key={n.label} className="relative" onMouseEnter={() => n.mega && setMega(true)} onMouseLeave={() => n.mega && setMega(false)}>
             <Link to={to(n.to)} className={cn('px-2 py-2 text-[13px] whitespace-nowrap inline-flex items-center gap-1 transition-colors', itemClass, isActive(n.to) && 'is-active')} aria-current={isActive(n.to) ? 'page' : undefined}
               aria-haspopup={n.mega ? 'true' : undefined} aria-expanded={n.mega ? mega : undefined} onFocus={() => n.mega && setMega(true)}>
-              {n.label}{n.mega && <ChevronDown size={13} />}
+              {n.label}{n.mega && <span aria-hidden className="text-[10px]">▾</span>}
             </Link>
             {n.mega && mega && (
               <div className="absolute left-0 top-full pt-2 z-50 w-[640px]" onMouseLeave={() => setMega(false)}>
@@ -113,4 +113,4 @@ export function FooterLinks() {
   ] as const
   return <>{cols.map(([h, ls]) => <div key={h}><h3 className="text-sm font-bold uppercase tracking-widest mb-4 !font-body">{h}</h3><ul className="space-y-2.5 text-sm opacity-85">{ls.map(([l, p]) => <li key={l}><Link className="hover:underline" to={to(p)}>{l}</Link></li>)}</ul></div>)}</>
 }
-void NavLink; void X; void useDesign
+void NavLink; void useDesign

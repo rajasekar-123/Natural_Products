@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Heart, Eye, ShoppingBag, Plus, Minus } from 'lucide-react'
+import { Heart } from 'lucide-react'
 import { motion } from 'framer-motion'
 import type { Product } from '@/types'
 import { ProductImage } from '@/components/common/ProductImage'
 import { Stars, Modal, Qty } from '@/components/common/ui'
-import { useDesign, useTo, toast } from '@/hooks'
+import { useTo, toast } from '@/hooks'
 import { useWishlistStore } from '@/stores/wishlistStore'
 import { useCartStore } from '@/stores/cartStore'
 import { availableOf } from '@/stores/productStore'
@@ -24,13 +24,13 @@ export function WishBtn({ id, className = '' }: { id: string; className?: string
 }
 
 export function ProductCard({ p }: { p: Product }) {
-  const design = useDesign(); const to = useTo(); const [qv, setQv] = useState(false)
+  const to = useTo(); const [qv, setQv] = useState(false)
   const v = firstAvailableVariant(p); const out = p.variants.every((x) => availableOf(x) === 0)
   const d = pct(v.price, v.mrp)
   const multi = p.variants.length > 1
   return (
-    <motion.article whileHover={{ y: design === 'organic' ? -4 : 0 }} className={cn('group relative flex flex-col h-full', design === 'organic' ? 'bg-surface rounded-theme-lg p-3 shadow-sm hover:shadow-lg transition-shadow' : 'bg-transparent')}>
-      <div className={cn('relative aspect-square overflow-hidden', design === 'organic' ? 'rounded-theme' : 'gold-border bg-surface')}>
+    <motion.article whileHover={{ y: -4 }} className="group relative flex flex-col h-full bg-surface rounded-theme-lg p-3 shadow-sm hover:shadow-lg transition-shadow">
+      <div className="relative aspect-square overflow-hidden rounded-theme bg-line/30">
         <Link to={to(`/product/${p.slug}`)} aria-label={p.name}><div className="h-full w-full transition-transform duration-700 group-hover:scale-105"><ProductImage product={p} view={0} /></div></Link>
         <div className="absolute top-2 left-2 flex flex-col gap-1">
           {out && <span className="badge bg-ink text-bg">Out of stock</span>}
@@ -39,21 +39,17 @@ export function ProductCard({ p }: { p: Product }) {
           {p.isNew && !p.freeShipTN && <span className="badge bg-primary text-onprimary">New</span>}
         </div>
         <div className="absolute top-2 right-2 flex flex-col gap-2"><WishBtn id={p.id} />
-          <button aria-label={`Quick view ${p.name}`} onClick={() => setQv(true)} className="h-9 w-9 rounded-full bg-white/90 shadow flex items-center justify-center opacity-100 md:opacity-0 group-hover:opacity-100 focus:opacity-100 transition"><Eye size={17} /></button></div>
-        {design === 'royal' && !out && (
-          <button onClick={() => (multi ? setQv(true) : addToCart(p, v.id))} className="absolute inset-x-0 bottom-0 bg-primary/95 text-onprimary text-xs uppercase tracking-widest py-3 translate-y-full group-hover:translate-y-0 focus:translate-y-0 transition-transform hidden md:block">Add to cart</button>)}
+          <button aria-label={`Quick view ${p.name}`} onClick={() => setQv(true)} className="rounded-full bg-white/90 shadow px-3 py-1.5 text-[11px] font-semibold opacity-100 md:opacity-0 group-hover:opacity-100 focus:opacity-100 transition">Quick view</button></div>
       </div>
-      <div className={cn('flex-1 flex flex-col pt-3', design === 'royal' && 'text-center')}>
+      <div className="flex-1 flex flex-col pt-3">
         <p className="text-[11px] uppercase tracking-widest text-muted">{p.category.replace(/-/g, ' ')}</p>
         <Link to={to(`/product/${p.slug}`)} className="font-head text-base md:text-lg leading-snug hover:text-primary mt-0.5">{p.name}</Link>
-        <div className={cn('mt-1', design === 'royal' && 'flex justify-center')}><Stars value={p.rating} count={p.reviewCount} /></div>
-        <div className={cn('mt-2 flex items-baseline gap-2', design === 'royal' && 'justify-center')}>
+        <div className="mt-1"><Stars value={p.rating} count={p.reviewCount} /></div>
+        <div className="mt-2 flex items-baseline gap-2">
           <span className="font-bold text-primary">{multi && <span className="text-xs font-normal text-muted">From </span>}{inr(v.price)}</span>
           {v.mrp && <span className="text-xs text-muted line-through">{inr(v.mrp)}</span>}
         </div>
-        {design === 'organic' && (
-          <button disabled={out} onClick={() => (multi ? setQv(true) : addToCart(p, v.id))} className="btn btn-primary mt-3 w-full btn-sm"><ShoppingBag size={15} /> {out ? 'Sold out' : multi ? 'Choose size' : 'Add to cart'}</button>)}
-        {design === 'royal' && <button disabled={out} onClick={() => (multi ? setQv(true) : addToCart(p, v.id))} className="md:hidden btn btn-outline btn-sm mt-3">{out ? 'Sold out' : 'Add to cart'}</button>}
+        <button disabled={out} onClick={() => (multi ? setQv(true) : addToCart(p, v.id))} className="btn btn-primary mt-3 w-full btn-sm">{out ? 'Sold out' : multi ? 'Choose size' : 'Add to cart'}</button>
       </div>
       <QuickView p={p} open={qv} onClose={() => setQv(false)} />
     </motion.article>
@@ -85,4 +81,4 @@ export function QuickView({ p, open, onClose }: { p: Product; open: boolean; onC
   )
 }
 // keep icon imports referenced for tree-shaking clarity
-void Plus; void Minus; void useCartStore
+void useCartStore

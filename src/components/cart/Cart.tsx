@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Trash2, Tag, X, ShoppingBag, MessageCircle } from 'lucide-react'
 import { Modal, Qty, Empty } from '@/components/common/ui'
 import { ProductImage } from '@/components/common/ProductImage'
 import { previewWhatsApp } from '@/components/common/WhatsApp'
@@ -27,7 +26,7 @@ export function waOrderText(t: Totals) {
 export function CouponBox({ t }: { t: Totals }) {
   const [code, setCode] = useState(''); const [err, setErr] = useState('')
   const { coupon, setCoupon } = useCartStore(); const coupons = useCouponStore((s) => s.coupons)
-  if (coupon && !t.couponError) return <div className="flex items-center justify-between rounded-theme bg-primary/10 px-3 py-2 text-sm"><span className="flex items-center gap-2"><Tag size={15} /> <b>{coupon}</b> applied — saved {inr(t.discount)}</span><button aria-label="Remove coupon" onClick={() => setCoupon(null)}><X size={16} /></button></div>
+  if (coupon && !t.couponError) return <div className="flex items-center justify-between rounded-theme bg-primary/10 px-3 py-2 text-sm"><span className="flex items-center gap-2"><b>{coupon}</b> applied — saved {inr(t.discount)}</span><button className="text-xs underline" aria-label="Remove coupon" onClick={() => setCoupon(null)}>Remove</button></div>
   return (
     <form onSubmit={(e) => { e.preventDefault(); const r = validateCoupon(code, t.subtotal, coupons); if (r.ok) { setCoupon(r.coupon!.code); setErr(''); setCode(''); toast(`Coupon ${r.coupon!.code} applied`) } else setErr(r.error!) }}>
       <div className="flex gap-2"><input className="input" placeholder="Coupon code (e.g. WELCOME10)" aria-label="Coupon code" value={code} onChange={(e) => setCode(e.target.value.toUpperCase())} /><button className="btn btn-outline">Apply</button></div>
@@ -64,7 +63,7 @@ export function CartLines({ t, compact = false }: { t: Totals; compact?: boolean
             </div>
             {l.qty >= l.available && <p className="text-[11px] text-amber-700 mt-1">Maximum available quantity reached</p>}
           </div>
-          <button aria-label={`Remove ${l.product.name}`} onClick={() => { remove(l.variantId); toast('Removed from cart', 'info') }} className="self-start p-1 text-muted hover:text-red-700"><Trash2 size={16} /></button>
+          <button aria-label={`Remove ${l.product.name}`} onClick={() => { remove(l.variantId); toast('Removed from cart', 'info') }} className="self-start px-1 text-xs underline text-muted hover:text-red-700">Remove</button>
         </li>
       ))}
       {compact && null}
@@ -77,14 +76,14 @@ export function CartDrawer() {
   const go = (p: string) => { setDrawer(false); nav(to(p)) }
   return (
     <Modal open={drawer} onClose={() => setDrawer(false)} title={`Your cart (${t.lines.length})`} side="right">
-      {t.lines.length === 0 ? <Empty icon={<ShoppingBag size={26} />} title="Your cart is empty" text="Discover seeds, nuts and herbal essentials." action={<button className="btn btn-primary" onClick={() => go('/shop')}>Start shopping</button>} /> : (
+      {t.lines.length === 0 ? <Empty title="Your cart is empty" text="Discover seeds, nuts and herbal essentials." action={<button className="btn btn-primary" onClick={() => go('/shop')}>Start shopping</button>} /> : (
         <div className="flex flex-col min-h-[calc(100%-56px)]">
           <div className="px-5 flex-1"><CartLines t={t} compact /></div>
           <div className="sticky bottom-0 bg-bg border-t border-line p-5 space-y-3">
             <CouponBox t={t} /><Summary t={t} />
             <button className="btn btn-primary w-full" onClick={() => go('/checkout')}>Proceed to checkout</button>
             <div className="grid grid-cols-2 gap-2"><button className="btn btn-outline btn-sm" onClick={() => go('/cart')}>View cart</button><button className="btn btn-ghost btn-sm border border-line" onClick={() => setDrawer(false)}>Continue shopping</button></div>
-            <button className="btn btn-sm w-full bg-[#25D366] text-white" onClick={() => previewWhatsApp(waOrderText(t))}><MessageCircle size={15} /> Order via WhatsApp</button>
+            <button className="btn btn-sm w-full bg-[#25D366] text-white" onClick={() => previewWhatsApp(waOrderText(t))}>Order via WhatsApp</button>
           </div>
         </div>)}
     </Modal>

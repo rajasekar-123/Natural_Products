@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react'
-import { useParams, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { create } from 'zustand'
 import type { Design, Customer } from '@/types'
 import { useAuthStore } from '@/stores/authStore'
 import { useCustomerStore } from '@/stores/customerStore'
 
-export const useDesign = (): Design => { const { design } = useParams(); return design === 'organic' ? 'organic' : 'royal' }
+export const useDesign = (): Design => 'organic'
 /** Build links that stay inside the current design: const to = useTo(); to('/shop') */
-export const useTo = () => { const d = useDesign(); return (p: string) => `/${d}${p === '/' ? '' : p}` }
+export const useTo = () => (p: string) => p
 export function useCustomer(): Customer | null {
   const id = useAuthStore((s) => s.customerId); const cs = useCustomerStore((s) => s.customers)
   return cs.find((c) => c.id === id) ?? null

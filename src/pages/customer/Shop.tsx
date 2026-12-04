@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { SlidersHorizontal, X, SearchX } from 'lucide-react'
 import { Crumbs, Empty, GridSkeleton, Modal } from '@/components/common/ui'
 import { ProductCard } from '@/components/products/ProductCard'
 import { useProductStore } from '@/stores/productStore'
@@ -41,13 +40,13 @@ export default function Shop() {
     <div className="container-x pb-12">
       <Crumbs items={[{ label: 'Shop', to: '/shop' }, ...(title !== 'All products' ? [{ label: String(title) }] : [])]} />
       <div className="flex flex-wrap items-end justify-between gap-3 mb-6"><div><h1 className="text-3xl md:text-4xl capitalize">{title}</h1><p className="text-sm text-muted mt-1">{results.length} product{results.length !== 1 && 's'}</p></div>
-        <div className="flex items-center gap-2"><button className="lg:hidden btn btn-outline btn-sm" onClick={() => setMobile(true)}><SlidersHorizontal size={15} /> Filters{active ? ` (${active})` : ''}</button>
+        <div className="flex items-center gap-2"><button className="lg:hidden btn btn-outline btn-sm" onClick={() => setMobile(true)}>Filters{active ? ` (${active})` : ''}</button>
           <label className="sr-only" htmlFor="sort">Sort by</label><select id="sort" className="input !w-auto" value={f.sort} onChange={(e) => set({ sort: e.target.value })}>{SORTS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select></div></div>
-      {active > 0 && <div className="flex flex-wrap gap-2 mb-5">{[['q', f.q], ['cat', catName], ['group', TITLES[f.group]], ['tag', f.tag], ['flag', f.flag], ['weight', f.weight], ['avail', f.avail && (f.avail === 'in' ? 'In stock' : 'Out of stock')], ['rating', f.rating && `${f.rating}★+`]].filter(([, v]) => v).map(([k, v]) => <button key={k as string} onClick={() => set({ [k as string]: null })} className="badge bg-primary/10 text-primary !text-xs !px-3 !py-1.5 inline-flex items-center gap-1">{v as string} <X size={12} aria-label="remove filter" /></button>)}</div>}
+      {active > 0 && <div className="flex flex-wrap gap-2 mb-5">{[['q', f.q], ['cat', catName], ['group', TITLES[f.group]], ['tag', f.tag], ['flag', f.flag], ['weight', f.weight], ['avail', f.avail && (f.avail === 'in' ? 'In stock' : 'Out of stock')], ['rating', f.rating && `${f.rating}★+`]].filter(([, v]) => v).map(([k, v]) => <button key={k as string} onClick={() => set({ [k as string]: null })} className="badge bg-primary/10 text-primary !text-xs !px-3 !py-1.5 inline-flex items-center gap-1">{v as string} <span aria-label="remove filter">✕</span></button>)}</div>}
       <div className="grid lg:grid-cols-[240px_1fr] gap-10">
         <aside className="hidden lg:block" aria-label="Filters">{Panel}</aside>
         <div>
-          {loading ? <GridSkeleton n={6} /> : shown.length === 0 ? <Empty icon={<SearchX size={28} />} title="No products match your filters" text="Try removing a filter or searching for something else." action={<button className="btn btn-primary" onClick={() => setSp(new URLSearchParams())}>Clear filters</button>} /> : (
+          {loading ? <GridSkeleton n={6} /> : shown.length === 0 ? <Empty title="No products match your filters" text="Try removing a filter or searching for something else." action={<button className="btn btn-primary" onClick={() => setSp(new URLSearchParams())}>Clear filters</button>} /> : (
             <><div className="grid grid-cols-2 md:grid-cols-3 gap-x-4 gap-y-8 md:gap-x-6">{shown.map((p) => <ProductCard key={p.id} p={p} />)}</div>
               {pages > 1 && <nav aria-label="Pagination" className="flex justify-center gap-1 mt-12">{Array.from({ length: pages }).map((_, i) => <button key={i} aria-current={page === i + 1 ? 'page' : undefined} onClick={() => { set({ page: i + 1 }); window.scrollTo({ top: 0, behavior: 'smooth' }) }} className={cn('h-10 w-10 border rounded-theme', page === i + 1 ? 'bg-primary text-onprimary border-primary' : 'border-line hover:bg-line/50')}>{i + 1}</button>)}</nav>}</>)}
         </div>

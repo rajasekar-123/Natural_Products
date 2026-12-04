@@ -1,7 +1,6 @@
 import { ReactNode, useEffect, useRef, useState, forwardRef } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
-import { Star, X, Minus, Plus, ChevronRight, Check, AlertCircle, Info, PackageOpen } from 'lucide-react'
 import { cn } from '@/utils'
 import { useToastStore, useTo } from '@/hooks'
 
@@ -22,7 +21,7 @@ export function Logo({ className = '', light = false }: { className?: string; li
 
 export const Stars = ({ value, count }: { value: number; count?: number }) => (
   <span className="inline-flex items-center gap-1 text-xs text-muted" aria-label={`Rated ${value} out of 5 (demo rating)`}>
-    <Star size={14} className="fill-accent text-accent" aria-hidden /> <b className="text-ink">{value.toFixed(1)}</b>{count !== undefined && <span>({count})</span>}
+    <span className="text-accent" aria-hidden>★</span> <b className="text-ink">{value.toFixed(1)}</b>{count !== undefined && <span>({count})</span>}
   </span>
 )
 
@@ -54,7 +53,7 @@ export function Modal({ open, onClose, title, children, wide = false, side }: { 
             className={cn('bg-bg text-ink shadow-2xl overflow-y-auto', side ? 'absolute right-0 top-0 h-full w-full max-w-md' : cn('relative w-full max-h-[90vh] rounded-theme-lg', wide ? 'max-w-4xl' : 'max-w-lg'))}>
             <div className="flex items-center justify-between border-b border-line px-5 py-3 sticky top-0 bg-bg z-10">
               <h2 className="font-head text-lg">{title}</h2>
-              <button onClick={onClose} aria-label="Close dialog" className="p-2 hover:bg-line/50 rounded-full"><X size={18} /></button>
+              <button onClick={onClose} aria-label="Close dialog" className="p-2 hover:bg-line/50 rounded-full">✕</button>
             </div>
             {children}
           </motion.div>
@@ -81,16 +80,16 @@ export function Toaster() {
       <AnimatePresence>{items.map((t) => (
         <motion.div key={t.id} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} onClick={() => drop(t.id)}
           className={cn('flex items-start gap-2 rounded-lg px-4 py-3 text-sm text-white shadow-xl cursor-pointer', t.kind === 'err' ? 'bg-red-700' : t.kind === 'info' ? 'bg-slate-700' : 'bg-emerald-800')}>
-          {t.kind === 'err' ? <AlertCircle size={18} /> : t.kind === 'info' ? <Info size={18} /> : <Check size={18} />}<span>{t.msg}</span></motion.div>))}</AnimatePresence>
+          <span>{t.msg}</span></motion.div>))}</AnimatePresence>
     </div>
   )
 }
 
 export const Qty = ({ value, onChange, max = 99, min = 1 }: { value: number; onChange: (n: number) => void; max?: number; min?: number }) => (
   <div className="inline-flex items-center border border-line rounded-theme bg-surface" role="group" aria-label="Quantity">
-    <button className="p-2.5 disabled:opacity-40" disabled={value <= min} onClick={() => onChange(value - 1)} aria-label="Decrease quantity"><Minus size={14} /></button>
+    <button className="p-2.5 disabled:opacity-40" disabled={value <= min} onClick={() => onChange(value - 1)} aria-label="Decrease quantity">−</button>
     <span className="w-8 text-center text-sm font-semibold" aria-live="polite">{value}</span>
-    <button className="p-2.5 disabled:opacity-40" disabled={value >= max} onClick={() => onChange(value + 1)} aria-label="Increase quantity"><Plus size={14} /></button>
+    <button className="p-2.5 disabled:opacity-40" disabled={value >= max} onClick={() => onChange(value + 1)} aria-label="Increase quantity">+</button>
   </div>
 )
 
@@ -101,13 +100,13 @@ export function Crumbs({ items }: { items: { label: string; to?: string }[] }) {
     <nav aria-label="Breadcrumb" className="text-xs text-muted py-4">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <ol className="flex flex-wrap items-center gap-1"><li><Link to={to('/')} className="hover:text-primary">Home</Link></li>
-        {items.map((c, i) => <li key={i} className="flex items-center gap-1"><ChevronRight size={12} />{c.to ? <Link to={to(c.to)} className="hover:text-primary">{c.label}</Link> : <span className="text-ink" aria-current="page">{c.label}</span>}</li>)}</ol>
+        {items.map((c, i) => <li key={i} className="flex items-center gap-1"><span aria-hidden>/</span>{c.to ? <Link to={to(c.to)} className="hover:text-primary">{c.label}</Link> : <span className="text-ink" aria-current="page">{c.label}</span>}</li>)}</ol>
     </nav>
   )
 }
 
 export const Empty = ({ title, text, action, icon }: { title: string; text?: string; action?: ReactNode; icon?: ReactNode }) => (
-  <div className="text-center py-16 px-4"><div className="mx-auto mb-4 w-16 h-16 rounded-full bg-line/50 flex items-center justify-center text-primary">{icon ?? <PackageOpen size={28} />}</div>
+  <div className="text-center py-16 px-4"><div className="mx-auto mb-4 w-16 h-16 rounded-full bg-line/50 flex items-center justify-center text-primary">{icon ?? <span className="font-head text-xl">·</span>}</div>
     <h3 className="font-head text-xl">{title}</h3>{text && <p className="text-sm text-muted mt-1 max-w-sm mx-auto">{text}</p>}{action && <div className="mt-5">{action}</div>}</div>
 )
 

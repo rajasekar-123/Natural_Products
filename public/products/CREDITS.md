@@ -1,0 +1,56 @@
+# Photo credits (Wikimedia Commons)
+
+Prototype imagery only. Replace with the client's own photography before launch.
+
+- pumpkin-seeds-1.jpg — Pumpkin Seeds macro 1.jpg — Daniel Schwen — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Pumpkin_Seeds_macro_1.jpg
+- pumpkin-seeds-2.jpg — Pumpkin seed. img 029.jpg — Dmitry Makeev — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pumpkin_seed._img_029.jpg
+- chia-seeds-1.jpg — Mexican chia seeds (2).jpg — Fumikas Sagisavas — CC0 — https://commons.wikimedia.org/wiki/File:Mexican_chia_seeds_(2).jpg
+- chia-seeds-2.jpg — Mexican chia seeds (1).jpg — Fumikas Sagisavas — CC0 — https://commons.wikimedia.org/wiki/File:Mexican_chia_seeds_(1).jpg
+- chia-seeds-3.jpg — Chiasamen 01 (fcm).jpg — Photograph:  Frank C. Müller, Frankfurt am Main — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chiasamen_01_(fcm).jpg
+- sunflower-seeds-1.jpg — Gfp-sunflower-seeds.jpg — Yinan Chen — Public Domain — https://commons.wikimedia.org/wiki/File:Gfp-sunflower-seeds.jpg
+- sunflower-seeds-2.jpg — Roasted Sunflower Seeds.jpg — Sannidhishetty — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Roasted_Sunflower_Seeds.jpg
+- flax-seeds-1.jpg — Brown flaxseed on spoon.jpg — Dvortygirl — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Brown_flaxseed_on_spoon.jpg
+- flax-seeds-2.jpg — Linum usitatissimum (linseed) in jar.jpg — Guglani — CC0 — https://commons.wikimedia.org/wiki/File:Linum_usitatissimum_(linseed)_in_jar.jpg
+- white-sesame-seeds-1.jpg — Sesam Seed White.JPG — Miansari66 — Public domain — https://commons.wikimedia.org/wiki/File:Sesam_Seed_White.JPG
+- white-sesame-seeds-2.jpg — White Sesame Seeds.jpg — Sannidhishetty — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:White_Sesame_Seeds.jpg
+- black-sesame-seeds-1.jpg — Sesame seed black.JPG — Miansari66 — Public domain — https://commons.wikimedia.org/wiki/File:Sesame_seed_black.JPG
+- black-sesame-seeds-2.jpg — Black sesame (1).jpg — Fumikas Sagisavas — CC0 — https://commons.wikimedia.org/wiki/File:Black_sesame_(1).jpg
+- black-sesame-seeds-3.jpg — Black sesame.jpg — 국립국어원 — CC BY-SA 2.0 kr — https://commons.wikimedia.org/wiki/File:Black_sesame.jpg
+- watermelon-seeds-1.jpg — Roasted watermelon seeds 1.jpg — Mx. Granger — CC0 — https://commons.wikimedia.org/wiki/File:Roasted_watermelon_seeds_1.jpg
+- watermelon-seeds-2.jpg — Roasted watermelon seeds 2.jpg — Mx. Granger — CC0 — https://commons.wikimedia.org/wiki/File:Roasted_watermelon_seeds_2.jpg
+- almonds-1.jpg — Almond Nuts.jpg — Mullookkaaran — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Almond_Nuts.jpg
+- almonds-2.jpg — Almendras-rafax.JPG — Rafael Ortega Díaz — Public domain — https://commons.wikimedia.org/wiki/File:Almendras-rafax.JPG
+- cashew-nuts-1.jpg — Roasted peeled cashews.jpg — Fumikas Sagisavas — CC0 — https://commons.wikimedia.org/wiki/File:Roasted_peeled_cashews.jpg
+- cashew-nuts-2.jpg — Cashews 1314.jpg — Khoule23 at English Wikipedia — Public domain — https://commons.wikimedia.org/wiki/File:Cashews_1314.jpg
+- cashew-nuts-3.jpg — Bowl of Cashews and Almonds (48140118636).jpg — NIAID — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bowl_of_Cashews_and_Almonds_(48140118636).jpg
+- pistachios-1.jpg — A handful of pistachio nuts.jpg — Miansari66 — Public domain — https://commons.wikimedia.org/wiki/File:A_handful_of_pistachio_nuts.jpg
+- pistachios-2.jpg — Fried pistachio nuts.jpg — Fumikas Sagisavas — CC0 — https://commons.wikimedia.org/wiki/File:Fried_pistachio_nuts.jpg
+- walnuts-1.jpg — Akhrot.JPG — Miansari66 — Public domain — https://commons.wikimedia.org/wiki/File:Akhrot.JPG
+- walnuts-2.jpg — 3 walnuts.jpg — J.Dncsn — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:3_walnuts.jpg
+- walnuts-3.jpg — Cevizler - Wallnuts.jpg — Zeynel Cebeci — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cevizler_-_Wallnuts.jpg
+- mixed-nuts-1.jpg — Mixed nuts bowl.jpg — User:Melchoir — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Mixed_nuts_bowl.jpg
+- mixed-nuts-2.jpg — Mixed nuts small white1.jpg — User:Melchoir — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Mixed_nuts_small_white1.jpg
+- mixed-nuts-3.jpg — Walnuts pistachios cashew almonds.jpg — piviso.com — CC0 — https://commons.wikimedia.org/wiki/File:Walnuts_pistachios_cashew_almonds.jpg
+- black-raisins-1.jpg — 2023 Rodzynki (1).jpg — Jacek Halicki — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Rodzynki_(1).jpg
+- black-raisins-2.jpg — 2023 Rodzynki (2).jpg — Jacek Halicki — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Rodzynki_(2).jpg
+- dates-1.jpg — Various-dried-dates-kurma.jpg — AKCD2 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Various-dried-dates-kurma.jpg
+- dates-2.jpg — Dried dates - 1.jpg — Mauro Cateb — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dried_dates_-_1.jpg
+- dried-figs-1.jpg — Fig (Dried).jpg — Miansari66 — Public domain — https://commons.wikimedia.org/wiki/File:Fig_(Dried).jpg
+- dried-figs-2.jpg — Dried Figs (1).jpg — Chefallen — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Dried_Figs_(1).jpg
+- moringa-powder-1.jpg — Moringa oleifera powder.jpg — CNEcija12345 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Moringa_oleifera_powder.jpg
+- moringa-powder-2.jpg — Moringa leaves powder.jpg — Satyalatha — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Moringa_leaves_powder.jpg
+- amla-powder-1.jpg — Amla.jpg — Parvathisri — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Amla.jpg
+- amla-powder-2.jpg — Nellikai.jpg — Manikandan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nellikai.jpg
+- curry-leaf-powder-1.jpg — Murraya koenigii leaves - curry leaves.jpg — Sonja Pauen - Stanhopea — CC BY 2.0 de — https://commons.wikimedia.org/wiki/File:Murraya_koenigii_leaves_-_curry_leaves.jpg
+- curry-leaf-powder-2.jpg — Curry leaves photography by Argha Mallick.jpg — Arghamallick5151 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Curry_leaves_photography_by_Argha_Mallick.jpg
+- tulsi-powder-1.jpg — Holy Basil (Ocimum tenuiflorum) 1.jpg — Mokkie — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Holy_Basil_(Ocimum_tenuiflorum)_1.jpg
+- tulsi-powder-2.jpg — (Ocimum tenuiflorum) Tulasi foliage 01.jpg — Adityamadhav83 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:(Ocimum_tenuiflorum)_Tulasi_foliage_01.jpg
+- palm-jaggery-1.jpg — Karuppatty jaggery.jpg — Netha Hussain — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Karuppatty_jaggery.jpg
+- palm-jaggery-2.jpg — Jaggery.JPG — Fritzs — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Jaggery.JPG
+- palm-jaggery-3.jpg — Jiggery, shaped.JPG — Sengai Podhuvan — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Jiggery,_shaped.JPG
+- roasted-makhana-1.jpg — Phool Makhana.JPG — Miansari66 — CC0 — https://commons.wikimedia.org/wiki/File:Phool_Makhana.JPG
+- roasted-makhana-2.jpg — Makhana as Snack from India.jpg — Toddy — CC0 — https://commons.wikimedia.org/wiki/File:Makhana_as_Snack_from_India.jpg
+- roasted-makhana-3.jpg — Roasted and spiced Foxnuts (Phool Makhana).jpg — Talupu — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Roasted_and_spiced_Foxnuts_(Phool_Makhana).jpg
+- seed-nut-trail-mix-1.jpg — Studentenfutter 01.JPG — Thogru — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Studentenfutter_01.JPG
+- seed-nut-trail-mix-2.jpg — Trail Mix.JPG — Papathanasiouk — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Trail_Mix.JPG
+- nuts-trial-combo-1.jpg — Mixed nuts small wood1.jpg — User:Melchoir — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Mixed_nuts_small_wood1.jpg

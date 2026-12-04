@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
-import { Check, CreditCard, AlertTriangle, PartyPopper } from 'lucide-react'
 import { Crumbs, Field, Empty } from '@/components/common/ui'
 import { CartLines, Summary, useCartTotals, CouponBox } from '@/components/cart/Cart'
 import { mobileRe } from '@/components/forms/Forms'
@@ -71,9 +70,9 @@ export default function Checkout() {
               <p className="text-xs text-muted">Shipping on your order: <b>{t.shipping ? inr(t.shipping) : 'Free'}</b>. {t.freeShipNote}</p>
               <div className="flex justify-between pt-2"><button className="btn btn-ghost" onClick={() => setStep(1)}>Back</button><button className="btn btn-primary" onClick={() => setStep(3)}>Continue to payment</button></div></div>)}
           {step === 3 && (
-            <div className="card p-5 space-y-3"><h2 className="text-xl flex items-center gap-2"><CreditCard size={20} /> Payment</h2>
+            <div className="card p-5 space-y-3"><h2 className="text-xl flex items-center gap-2">Payment</h2>
               <p className="text-xs bg-accent/20 border border-accent/40 rounded p-2">Demo only: no real payment details are collected or charged.</p>
-              {err && <p className="flex gap-2 text-sm text-red-700 bg-red-50 p-3 rounded" role="alert"><AlertTriangle size={18} />{err}</p>}
+              {err && <p className="flex gap-2 text-sm text-red-700 bg-red-50 p-3 rounded" role="alert">{err}</p>}
               {enabled.map((m) => <label key={m.id} className={cn('flex items-center gap-3 p-4 border rounded-theme cursor-pointer', method === m.id ? 'border-primary bg-primary/5' : 'border-line')}><input type="radio" name="pay" checked={method === m.id} onChange={() => setMethod(m.id)} /><span><b className="block text-sm">{m.label}</b><span className="text-xs text-muted">{m.hint}</span></span></label>)}
               {method !== 'cod' && <fieldset className="text-sm"><legend className="label">Demo payment outcome</legend><label className="mr-5"><input type="radio" checked={scenario === 'success'} onChange={() => setScenario('success')} /> Payment success</label><label><input type="radio" checked={scenario === 'failure'} onChange={() => setScenario('failure')} /> Payment failure</label></fieldset>}
               <div className="flex justify-between pt-2"><button className="btn btn-ghost" onClick={() => setStep(2)}>Back</button><button className="btn btn-primary" onClick={() => { setErr(''); setStep(4) }}>Review order</button></div></div>)}
@@ -116,13 +115,13 @@ function Confirmation({ o }: { o: Order }) {
   const to = useTo()
   return (
     <div className="container-x py-12 max-w-2xl text-center">
-      <div className="mx-auto h-16 w-16 rounded-full bg-primary text-onprimary flex items-center justify-center"><PartyPopper size={30} /></div>
+      
       <h1 className="text-3xl md:text-4xl mt-5">Thank you! Order placed.</h1><p className="text-muted mt-2">Your demo order <b className="text-ink">{o.id}</b> has been created. No real order or payment was processed.</p>
       <div className="card p-5 mt-8 text-left text-sm space-y-3"><ul className="divide-y divide-line">{o.items.map((i) => <li key={i.variantId} className="py-2 flex justify-between"><span>{i.name} ({i.label}) × {i.qty}</span><span>{inr(i.price * i.qty)}</span></li>)}</ul>
         <div className="flex justify-between"><span>Subtotal</span><span>{inr(o.subtotal)}</span></div>{o.discount > 0 && <div className="flex justify-between text-emerald-700"><span>Discount ({o.coupon})</span><span>−{inr(o.discount)}</span></div>}<div className="flex justify-between"><span>Shipping</span><span>{o.shipping ? inr(o.shipping) : 'Free'}</span></div>
         <div className="flex justify-between font-bold text-base border-t border-line pt-2"><span>Total</span><span className="text-primary">{inr(o.total)}</span></div>
         <p className="text-muted">Payment: {o.payment.method} ({o.payment.status}) · Estimated delivery {fmtDate(o.estimatedDelivery)}</p></div>
-      <div className="mt-8 flex flex-wrap justify-center gap-3"><Link className="btn btn-primary" to={to(`/track?id=${o.id}`)}><Check size={16} /> Track order</Link><Link className="btn btn-outline" to={to('/shop')}>Continue shopping</Link></div>
+      <div className="mt-8 flex flex-wrap justify-center gap-3"><Link className="btn btn-primary" to={to(`/track?id=${o.id}`)}>Track order</Link><Link className="btn btn-outline" to={to('/shop')}>Continue shopping</Link></div>
     </div>
   )
 }

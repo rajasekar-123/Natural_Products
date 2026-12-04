@@ -3,7 +3,6 @@ import { Link, NavLink, Navigate, Route, Routes, useNavigate, useParams } from '
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
-import { Star } from 'lucide-react'
 import { Crumbs, Empty, Field, Modal, Confirm, Stars } from '@/components/common/ui'
 import { ProductCard } from '@/components/products/ProductCard'
 import { mobileRe } from '@/components/forms/Forms'
@@ -71,7 +70,7 @@ function OrderPage({ c }: { c: Customer }) {
 function ReviewModal({ item, order, onClose, c }: { item: Order['items'][number]; order: Order; onClose: () => void; c: Customer }) {
   const [r, setR] = useState(5); const [t, setT] = useState(''); const add = useContentStore((s) => s.addReview); const patch = useOrderStore((s) => s.patch)
   return <Modal open onClose={onClose} title={`Review ${item.name}`}><form className="p-5 space-y-3" onSubmit={(e) => { e.preventDefault(); if (t.trim().length < 5) return toast('Please write a short review', 'err'); add({ id: uid('r'), productId: item.productId, author: c.name.split(' ')[0], rating: r, text: t, createdAt: new Date().toISOString() }); patch(order.id, (o) => ({ ...o, reviewed: [...(o.reviewed ?? []), item.productId] })); toast('Review submitted'); onClose() }}>
-    <div className="flex gap-1" role="radiogroup" aria-label="Rating">{[1, 2, 3, 4, 5].map((n) => <button type="button" key={n} role="radio" aria-checked={r === n} aria-label={`${n} stars`} onClick={() => setR(n)}><Star size={26} className={n <= r ? 'fill-accent text-accent' : 'text-line'} /></button>)}</div>
+    <div className="flex gap-1" role="radiogroup" aria-label="Rating">{[1, 2, 3, 4, 5].map((n) => <button type="button" key={n} role="radio" aria-checked={r === n} aria-label={`${n} stars`} onClick={() => setR(n)}><span className={`text-3xl ${n <= r ? 'text-accent' : 'text-line'}`}>★</span></button>)}</div>
     <Field label="Your review" as="textarea" rows={4} value={t} onChange={(e: any) => setT(e.target.value)} /><button className="btn btn-primary">Submit review</button></form></Modal>
 }
 

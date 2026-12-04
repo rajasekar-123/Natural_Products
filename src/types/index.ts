@@ -1,4 +1,4 @@
-export type Design = 'royal' | 'organic'
+export type Design = 'organic'
 export interface Variant { id: string; label: string; grams: number; price: number; mrp?: number; stock: number; reserved: number }
 export interface Product {
   id: string; slug: string; name: string; category: string; group: string; kind: string; color: string; short: string; description: string

@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Check, Zap } from 'lucide-react'
 import { ProductImage } from '@/components/common/ProductImage'
 import { Reveal, SectionTitle } from '@/components/common/ui'
 import { ProductRail, Lifestyle, Ingredients, WhyChoose, BrandStory, Testimonials, BlogTeasers, HomeFaq, NewsletterBlock, WhatsAppAssist } from '@/components/common/HomeSections'
@@ -18,7 +17,7 @@ export default function OrganicHome() {
     <>
       <section className="container-x pt-6 md:pt-12 pb-10"><div className="grid lg:grid-cols-12 gap-6 items-stretch">
         <div className="lg:col-span-7 bg-[#EDE4D3] rounded-[32px] p-8 md:p-14 flex flex-col justify-center relative overflow-hidden">
-          <span className="badge bg-primary text-onprimary self-start mb-5"><Zap size={11} className="inline" /> Free shipping on the 5 Seeds Combo in Tamil Nadu</span>
+          <span className="badge bg-primary text-onprimary self-start mb-5">Free shipping on the 5 Seeds Combo in Tamil Nadu</span>
           <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-5xl md:text-7xl leading-[0.98] text-ink">Good Food.<br /><span className="text-primary">Naturally.</span></motion.h1>
           <p className="mt-5 text-lg text-muted max-w-md">Simple, wholesome ingredients for a healthier everyday routine.</p>
           <div className="mt-8 flex flex-wrap gap-3"><Link to={to('/shop')} className="btn btn-primary !rounded-full px-7">Shop Now</Link><Link to={to('/shop?group=combo')} className="btn btn-outline !rounded-full px-7">Discover Our Combos</Link></div>
@@ -40,7 +39,7 @@ export default function OrganicHome() {
 
       <section className="container-x py-10"><div className="rounded-[32px] bg-primary text-onprimary grid md:grid-cols-2 overflow-hidden">
         <div className="p-8 md:p-14"><span className="badge bg-white/20">Best value combo</span><h2 className="text-4xl md:text-5xl mt-4">5 Seeds Combo</h2><p className="opacity-85 mt-2">1.250 KG · {inr(529)} · Free shipping across Tamil Nadu</p>
-          <ul className="mt-5 space-y-1.5 text-sm">{combo.comboItems?.map((c) => <li key={c} className="flex gap-2"><Check size={16} />{c}</li>)}</ul>
+          <ul className="mt-5 space-y-1.5 text-sm">{combo.comboItems?.map((c) => <li key={c} className="flex gap-2"><span aria-hidden>•</span>{c}</li>)}</ul>
           <div className="mt-7 flex gap-3 flex-wrap"><button className="btn !rounded-full bg-white text-primary" onClick={() => addToCart(combo, combo.variants[0].id)}>Add to cart — {inr(529)}</button><Link className="btn !rounded-full border border-white/50" to={to(`/product/${combo.slug}`)}>Details</Link></div></div>
         <div className="min-h-[280px]"><ProductImage product={combo} view={1} /></div></div></section>
 

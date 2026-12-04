@@ -4,7 +4,7 @@
     "name": "Demo Customer",
     "email": "demo@nayam.demo",
     "mobile": "9840010000",
-    "joinedAt": "2026-10-04T20:47:34.102Z",
+    "joinedAt": "2026-10-05T05:37:44.538Z",
     "segment": "VIP",
     "addresses": [
       {
@@ -30,7 +30,7 @@
     "name": "Karthik Subramanian",
     "email": "karthik@example.com",
     "mobile": "9840011111",
-    "joinedAt": "2026-10-12T20:47:34.102Z",
+    "joinedAt": "2026-10-13T05:37:44.538Z",
     "segment": "Regular",
     "addresses": [
       {
@@ -56,7 +56,7 @@
     "name": "Meena Lakshmi",
     "email": "meena@example.com",
     "mobile": "9840012222",
-    "joinedAt": "2026-10-20T20:47:34.102Z",
+    "joinedAt": "2026-10-21T05:37:44.538Z",
     "segment": "New",
     "addresses": [
       {
@@ -82,7 +82,7 @@
     "name": "Arun Kumar",
     "email": "arun@example.com",
     "mobile": "9840013333",
-    "joinedAt": "2026-10-28T20:47:34.102Z",
+    "joinedAt": "2026-10-29T05:37:44.538Z",
     "segment": "Regular",
     "addresses": [
       {
@@ -108,7 +108,7 @@
     "name": "Divya Bharathi",
     "email": "divya@example.com",
     "mobile": "9840014444",
-    "joinedAt": "2026-11-05T20:47:34.102Z",
+    "joinedAt": "2026-11-06T05:37:44.538Z",
     "segment": "At risk",
     "addresses": [
       {
@@ -134,7 +134,7 @@
     "name": "Suresh Babu",
     "email": "suresh@example.com",
     "mobile": "9840015555",
-    "joinedAt": "2026-11-13T20:47:34.102Z",
+    "joinedAt": "2026-11-14T05:37:44.538Z",
     "segment": "New",
     "addresses": [
       {

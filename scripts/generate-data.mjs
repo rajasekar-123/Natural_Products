@@ -1,6 +1,7 @@
 // Generates the mock JSON data files in src/data. Run: npm run gen:data
 // All catalogue content except the 5 Seeds Combo name/contents/price is ILLUSTRATIVE DEMO content.
-import { writeFileSync } from 'node:fs'
+import { writeFileSync, readFileSync, existsSync } from 'node:fs'
+const IMG = existsSync(new URL('./product-images.json', import.meta.url)) ? JSON.parse(readFileSync(new URL('./product-images.json', import.meta.url), 'utf8')) : {}
 
 const out = (n, d) => writeFileSync(new URL(`../src/data/${n}.json`, import.meta.url), JSON.stringify(d, null, 2))
 const DAY = 86400000
@@ -100,7 +101,7 @@ const extra = [
   variants: [{ id: `${e.slug}-std`, label: 'Standard pack', grams: 600, price: e.price, mrp: e.mrp, stock: 25 + i * 5, reserved: 0 }], rating: 4.6, reviewCount: 18, popularity: 70 - i * 8, freeShipTN: false,
   comboItems: undefined, bestseller: false, isNew: i === 0, featured: i === 1, createdAt: iso(now - (10 + i) * DAY),
 }))
-const allProducts = [combo, ...extra, ...products]
+const allProducts = [combo, ...extra, ...products].map((p) => ({ ...p, images: IMG[p.slug] ?? [] }))
 out('products', allProducts)
 out('categories', categories)
 

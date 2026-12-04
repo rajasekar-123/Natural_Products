@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { create } from 'zustand'
-import { MessageCircle, ExternalLink } from 'lucide-react'
 import { Modal } from './ui'
 import { waLink, WA_TEMPLATES } from '@/utils'
 import { useSettingsStore } from '@/stores/settingsStore'
@@ -21,7 +20,7 @@ export function WhatsAppDialog() {
         <textarea id="wa-msg" className="input min-h-[140px]" value={value} onChange={(e) => setMsg(e.target.value)} />
         <div className="flex justify-end gap-2">
           <button className="btn btn-ghost" onClick={() => { hide(); setMsg('') }}>Cancel</button>
-          <a className="btn btn-primary" href={waLink(wa, value)} target="_blank" rel="noreferrer" onClick={() => { hide(); setMsg('') }}><ExternalLink size={16} /> Open WhatsApp</a>
+          <a className="btn btn-primary" href={waLink(wa, value)} target="_blank" rel="noreferrer" onClick={() => { hide(); setMsg('') }}>Open WhatsApp</a>
         </div>
       </div>
     </Modal>
@@ -39,7 +38,7 @@ export function WhatsAppFab({ className = '' }: { className?: string }) {
           {opts.map(([l, t]) => <button key={l} role="menuitem" className="block w-full text-left text-sm px-3 py-2 rounded hover:bg-line/50" onClick={() => { setOpen(false); previewWhatsApp(t) }}>{l}</button>)}
         </div>
       )}
-      <button aria-label="WhatsApp support" aria-expanded={open} onClick={() => setOpen(!open)} className="h-14 w-14 rounded-full bg-[#25D366] text-white shadow-xl flex items-center justify-center hover:scale-105 transition ml-auto"><MessageCircle size={26} /></button>
+      <button aria-label="WhatsApp support" aria-expanded={open} onClick={() => setOpen(!open)} className="rounded-full bg-[#25D366] text-white shadow-xl px-5 py-3.5 text-sm font-bold hover:scale-105 transition ml-auto block">WhatsApp</button>
     </div>
   )
 }

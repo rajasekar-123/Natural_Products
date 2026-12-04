@@ -17,7 +17,7 @@ export function AdminLogin() {
     <div data-design="admin" className="min-h-screen flex items-center justify-center p-4 bg-[#eef1ee]"><div className="w-full max-w-sm card p-7"><div className="flex justify-center"><Logo /></div><h1 className="text-2xl text-center mt-5 font-head">Admin portal</h1>
       <p className="text-xs text-center bg-accent/20 border border-accent/40 rounded p-2 mt-3">Demo admin · <code>{DEMO_ADMIN.email}</code> / <code>{DEMO_ADMIN.password}</code></p>
       <form className="mt-5 space-y-4" onSubmit={(e) => { e.preventDefault(); go(email, pw) }}><Field label="Email" type="email" value={email} onChange={(e: any) => setEmail(e.target.value)} /><Field label="Password" type="password" value={pw} onChange={(e: any) => setPw(e.target.value)} error={err} /><button className="btn btn-primary w-full" disabled={busy}>Sign in</button></form>
-      <button className="btn btn-gold w-full mt-3" onClick={() => go(DEMO_ADMIN.email, DEMO_ADMIN.password)}>Demo admin login</button><Link to="/" className="block text-center text-sm mt-4 text-primary">← Back to design preview</Link></div><Toaster /></div>
+      <button className="btn btn-gold w-full mt-3" onClick={() => go(DEMO_ADMIN.email, DEMO_ADMIN.password)}>Demo admin login</button><Link to="/" className="block text-center text-sm mt-4 text-primary">← Back to store</Link></div><Toaster /></div>
   )
 }
 
@@ -27,7 +27,7 @@ export default function AdminShell() {
   const side = (
     <div className="h-full flex flex-col bg-[#0b3b30] text-white"><div className="p-5 border-b border-white/10"><Logo light /><p className="text-[10px] mt-2 text-accent tracking-widest uppercase">Admin · Demo</p></div>
       <nav aria-label="Admin" className="flex-1 p-3 space-y-1">{NAV.map(([p, l, I]) => <NavLink key={p} end={p === ''} to={`/admin${p ? '/' + p : ''}`} onClick={() => setOpen(false)} className={({ isActive }) => cn('flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm', isActive ? 'bg-white/15 font-semibold text-accent' : 'text-white/80 hover:bg-white/10')}><I size={18} />{l}</NavLink>)}</nav>
-      <div className="p-3 border-t border-white/10 space-y-1 text-sm"><Link to="/royal" className="flex items-center gap-2 px-3 py-2 hover:bg-white/10 rounded-lg"><ExternalLink size={16} /> View Royal store</Link><Link to="/organic" className="flex items-center gap-2 px-3 py-2 hover:bg-white/10 rounded-lg"><ExternalLink size={16} /> View Organic store</Link><button className="flex w-full items-center gap-2 px-3 py-2 hover:bg-white/10 rounded-lg" onClick={() => { setAdmin(false); nav('/admin/login') }}><LogOut size={16} /> Logout</button></div></div>
+      <div className="p-3 border-t border-white/10 space-y-1 text-sm"><Link to="/" className="flex items-center gap-2 px-3 py-2 hover:bg-white/10 rounded-lg"><ExternalLink size={16} /> View store</Link><button className="flex w-full items-center gap-2 px-3 py-2 hover:bg-white/10 rounded-lg" onClick={() => { setAdmin(false); nav('/admin/login') }}><LogOut size={16} /> Logout</button></div></div>
   )
   return (
     <div data-design="admin" className="min-h-screen flex bg-[#f3f5f3]"><aside className="hidden lg:block w-64 shrink-0 sticky top-0 h-screen">{side}</aside>

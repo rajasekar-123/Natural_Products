@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { Heart, Phone, Mail, MapPin, Package, Check, Truck, Home, XCircle, ClipboardCheck, Box } from 'lucide-react'
 import { Crumbs, Empty, DemoTag, Confirm } from '@/components/common/ui'
 import { ProductCard } from '@/components/products/ProductCard'
 import { FaqList } from '@/components/common/HomeSections'
@@ -25,19 +24,18 @@ export function Wishlist() {
   return (
     <div className="container-x pb-12"><Crumbs items={[{ label: 'Wishlist' }]} />
       <div className="flex items-center justify-between mb-6"><h1 className="text-3xl md:text-4xl">My wishlist ({items.length})</h1>{items.length > 0 && <div className="flex gap-2"><button className="btn btn-primary btn-sm" onClick={moveAll}>Move all to cart</button><button className="btn btn-outline btn-sm" onClick={() => setC(true)}>Clear wishlist</button></div>}</div>
-      {items.length === 0 ? <Empty icon={<Heart size={28} />} title="Your wishlist is empty" text="Tap the heart on any product to save it for later." action={<Link className="btn btn-primary" to={to('/shop')}>Browse products</Link>} /> : <div className="grid grid-cols-2 md:grid-cols-4 gap-6">{items.map((p) => <div key={p.id}><ProductCard p={p} /><button className="btn btn-outline btn-sm w-full mt-2" onClick={() => { const v = firstAvailableVariant(p); if (addToCart(p, v.id, 1)) useWishlistStore.getState().remove(p.id) }}>Move to cart</button></div>)}</div>}
+      {items.length === 0 ? <Empty title="Your wishlist is empty" text="Tap the heart on any product to save it for later." action={<Link className="btn btn-primary" to={to('/shop')}>Browse products</Link>} /> : <div className="grid grid-cols-2 md:grid-cols-4 gap-6">{items.map((p) => <div key={p.id}><ProductCard p={p} /><button className="btn btn-outline btn-sm w-full mt-2" onClick={() => { const v = firstAvailableVariant(p); if (addToCart(p, v.id, 1)) useWishlistStore.getState().remove(p.id) }}>Move to cart</button></div>)}</div>}
       <Confirm open={c} onClose={() => setC(false)} onConfirm={() => { clear(); toast('Wishlist cleared', 'info') }} title="Clear wishlist?" message="This removes all saved products." confirmLabel="Clear" danger /></div>
   )
 }
 
-const STEP_ICONS = [ClipboardCheck, Check, Box, Package, Truck, Home]
 export function OrderTimeline({ o }: { o: Order }) {
   const cancelled = o.status === 'Cancelled'; const cur = ORDER_STATUSES.indexOf(o.status as any)
   return (
     <div>
-      {cancelled && <p className="flex items-center gap-2 text-red-700 font-semibold mb-3"><XCircle size={18} /> This order was cancelled.</p>}
-      <ol className="grid grid-cols-2 md:grid-cols-6 gap-3">{ORDER_STATUSES.map((s, i) => { const I = STEP_ICONS[i]; const h = o.statusHistory.find((x) => x.status === s); const on = !cancelled && i <= cur
-        return <li key={s} className="text-center"><div className={cn('mx-auto h-12 w-12 rounded-full flex items-center justify-center border-2', on ? 'bg-primary text-onprimary border-primary' : 'border-line text-muted')}><I size={20} /></div><p className={cn('text-xs mt-2 font-semibold', on ? 'text-ink' : 'text-muted')}>{s}</p><p className="text-[10px] text-muted">{h ? fmtDateTime(h.at) : '—'}</p></li> })}</ol>
+      {cancelled && <p className="flex items-center gap-2 text-red-700 font-semibold mb-3">This order was cancelled.</p>}
+      <ol className="grid grid-cols-2 md:grid-cols-6 gap-3">{ORDER_STATUSES.map((s, i) => { const h = o.statusHistory.find((x) => x.status === s); const on = !cancelled && i <= cur
+        return <li key={s} className="text-center"><div className={cn('mx-auto h-12 w-12 rounded-full flex items-center justify-center border-2', on ? 'bg-primary text-onprimary border-primary' : 'border-line text-muted')}>{on ? '✓' : i + 1}</div><p className={cn('text-xs mt-2 font-semibold', on ? 'text-ink' : 'text-muted')}>{s}</p><p className="text-[10px] text-muted">{h ? fmtDateTime(h.at) : '—'}</p></li> })}</ol>
       <div className="hidden md:block h-1.5 bg-line rounded mt-4 overflow-hidden"><div className="h-full bg-primary transition-all" style={{ width: cancelled ? 0 : `${((cur + 1) / ORDER_STATUSES.length) * 100}%` }} /></div>
     </div>
   )
@@ -75,7 +73,7 @@ export function Contact() {
   const st = useSettingsStore((s) => s.settings.store); useSeo('Contact Us')
   return (
     <div className="container-x pb-12"><Crumbs items={[{ label: 'Contact' }]} /><h1 className="text-4xl">Contact us</h1>
-      <div className="grid md:grid-cols-2 gap-10 mt-8"><div className="space-y-4 text-sm"><p className="flex gap-3"><Phone size={18} className="text-primary" /> {st.phone}</p><p className="flex gap-3"><Mail size={18} className="text-primary" /> {st.email}</p><p className="flex gap-3"><MapPin size={18} className="text-primary" /> {st.address}</p><button className="btn bg-[#25D366] text-white" onClick={() => previewWhatsApp(WA_TEMPLATES.general)}>Chat on WhatsApp</button></div><div className="card p-6"><ContactForm /></div></div></div>
+      <div className="grid md:grid-cols-2 gap-10 mt-8"><div className="space-y-4 text-sm"><p><b>Phone / WhatsApp:</b> {st.phone}</p><p><b>Email:</b> {st.email}</p><p><b>Address:</b> {st.address}</p><button className="btn bg-[#25D366] text-white" onClick={() => previewWhatsApp(WA_TEMPLATES.general)}>Chat on WhatsApp</button></div><div className="card p-6"><ContactForm /></div></div></div>
   )
 }
 export function Faq() { const faqs = useContentStore((s) => s.content.faqs); useSeo('FAQ'); return <div className="container-x pb-12 max-w-3xl"><Crumbs items={[{ label: 'FAQ' }]} /><h1 className="text-4xl mb-6">Frequently asked questions</h1><FaqList items={faqs} /></div> }

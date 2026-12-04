@@ -1,0 +1,113 @@
+{
+  "pumpkin-seeds": [
+    "/products/pumpkin-seeds-1.jpg",
+    "/products/pumpkin-seeds-2.jpg"
+  ],
+  "chia-seeds": [
+    "/products/chia-seeds-1.jpg",
+    "/products/chia-seeds-2.jpg",
+    "/products/chia-seeds-3.jpg"
+  ],
+  "sunflower-seeds": [
+    "/products/sunflower-seeds-1.jpg",
+    "/products/sunflower-seeds-2.jpg"
+  ],
+  "flax-seeds": [
+    "/products/flax-seeds-1.jpg",
+    "/products/flax-seeds-2.jpg"
+  ],
+  "white-sesame-seeds": [
+    "/products/white-sesame-seeds-1.jpg",
+    "/products/white-sesame-seeds-2.jpg"
+  ],
+  "black-sesame-seeds": [
+    "/products/black-sesame-seeds-1.jpg",
+    "/products/black-sesame-seeds-2.jpg",
+    "/products/black-sesame-seeds-3.jpg"
+  ],
+  "watermelon-seeds": [
+    "/products/watermelon-seeds-1.jpg",
+    "/products/watermelon-seeds-2.jpg"
+  ],
+  "almonds": [
+    "/products/almonds-1.jpg",
+    "/products/almonds-2.jpg"
+  ],
+  "cashew-nuts": [
+    "/products/cashew-nuts-1.jpg",
+    "/products/cashew-nuts-2.jpg",
+    "/products/cashew-nuts-3.jpg"
+  ],
+  "pistachios": [
+    "/products/pistachios-1.jpg",
+    "/products/pistachios-2.jpg"
+  ],
+  "walnuts": [
+    "/products/walnuts-1.jpg",
+    "/products/walnuts-2.jpg",
+    "/products/walnuts-3.jpg"
+  ],
+  "mixed-nuts": [
+    "/products/mixed-nuts-1.jpg",
+    "/products/mixed-nuts-2.jpg",
+    "/products/mixed-nuts-3.jpg"
+  ],
+  "black-raisins": [
+    "/products/black-raisins-1.jpg",
+    "/products/black-raisins-2.jpg"
+  ],
+  "dates": [
+    "/products/dates-1.jpg",
+    "/products/dates-2.jpg"
+  ],
+  "dried-figs": [
+    "/products/dried-figs-1.jpg",
+    "/products/dried-figs-2.jpg"
+  ],
+  "moringa-powder": [
+    "/products/moringa-powder-1.jpg",
+    "/products/moringa-powder-2.jpg"
+  ],
+  "amla-powder": [
+    "/products/amla-powder-1.jpg",
+    "/products/amla-powder-2.jpg"
+  ],
+  "curry-leaf-powder": [
+    "/products/curry-leaf-powder-1.jpg",
+    "/products/curry-leaf-powder-2.jpg"
+  ],
+  "tulsi-powder": [
+    "/products/tulsi-powder-1.jpg",
+    "/products/tulsi-powder-2.jpg"
+  ],
+  "palm-jaggery": [
+    "/products/palm-jaggery-1.jpg",
+    "/products/palm-jaggery-2.jpg",
+    "/products/palm-jaggery-3.jpg"
+  ],
+  "roasted-makhana": [
+    "/products/roasted-makhana-1.jpg",
+    "/products/roasted-makhana-2.jpg",
+    "/products/roasted-makhana-3.jpg"
+  ],
+  "seed-nut-trail-mix": [
+    "/products/seed-nut-trail-mix-1.jpg",
+    "/products/seed-nut-trail-mix-2.jpg"
+  ],
+  "nuts-trial-combo": [
+    "/products/nuts-trial-combo-1.jpg",
+    "/products/almonds-1.jpg"
+  ],
+  "festive-gift-hamper": [
+    "/products/mixed-nuts-3.jpg",
+    "/products/dates-1.jpg",
+    "/products/black-raisins-1.jpg"
+  ],
+  "5-seeds-combo": [
+    "/products/pumpkin-seeds-1.jpg",
+    "/products/chia-seeds-1.jpg",
+    "/products/sunflower-seeds-1.jpg",
+    "/products/flax-seeds-1.jpg",
+    "/products/white-sesame-seeds-1.jpg"
+  ]
+}
